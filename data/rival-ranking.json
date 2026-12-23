@@ -1,0 +1,22 @@
+{
+ "updatedAt": "2026-12-23T15:12:09.376Z",
+ "total": 2,
+ "top": [
+  {
+   "rank": 1,
+   "nickname": "엄스7",
+   "level": 35,
+   "kills": 54,
+   "deaths": 4,
+   "battles": 58
+  },
+  {
+   "rank": 2,
+   "nickname": "중년아재4",
+   "level": 20,
+   "kills": 2,
+   "deaths": 0,
+   "battles": 2
+  }
+ ]
+}

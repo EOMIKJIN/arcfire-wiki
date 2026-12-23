@@ -123,6 +123,61 @@ html:lang(en) body { word-break: normal; }
 .keyart .corner.tl { top: -10px; left: -10px; border-right: 0; border-bottom: 0; }
 .keyart .corner.br { bottom: -10px; right: -10px; border-left: 0; border-top: 0; }
 .keyart .label { position: absolute; left: 18px; bottom: 14px; z-index: 2; font-family: var(--mono); font-size: 11px; letter-spacing: .26em; color: #ffd8a8; }
+/* ★12-24 숙적 랭킹 TOP 10 — 키아트 오른쪽 위 유리 패널(데이터 = data/rival-ranking.json · 1일 1회 갱신) */
+.rival-board {
+  position: absolute; z-index: 4; top: 6%; right: -3%; width: min(300px, 46%);
+  padding: 14px 14px 10px; border-radius: 14px;
+  background: linear-gradient(160deg, rgba(14,16,30,.82), rgba(8,9,18,.72));
+  border: 1px solid rgba(255, 190, 120, .32);
+  box-shadow: 0 30px 70px -30px rgba(0,0,0,.95), 0 0 60px -20px rgba(255,130,50,.45), inset 0 1px 0 rgba(255,255,255,.06);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  animation: rbIn 1.1s 1.2s cubic-bezier(.2,.8,.2,1) both; overflow: hidden;
+}
+.rival-board::before { /* 위쪽 흐르는 빛줄 */
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, #ffb15c, #fff1d6, #ffb15c, transparent); background-size: 200% 100%;
+  animation: rbLine 3.2s linear infinite;
+}
+.rb-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.rb-head .rb-pulse { width: 8px; height: 8px; border-radius: 50%; background: #ff5a3c; box-shadow: 0 0 0 0 rgba(255,90,60,.7); animation: rbPulse 1.8s infinite; }
+.rb-head b { font-family: var(--mono); font-size: 11px; letter-spacing: .22em; color: #ffd8a8; }
+.rb-head small { margin-left: auto; font-family: var(--mono); font-size: 9px; letter-spacing: .12em; color: rgba(255,230,200,.55); }
+.rb-title { font-size: 15px; font-weight: 800; letter-spacing: .02em; color: #fff; margin: 0 0 8px; }
+.rb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.rb-row {
+  display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 8px;
+  padding: 5px 8px; border-radius: 8px; background: rgba(255,255,255,.035);
+  opacity: 0; transform: translateX(26px); animation: rbRow .6s cubic-bezier(.2,.8,.2,1) forwards;
+  font-size: 12.5px; color: #e9ecf5; position: relative; overflow: hidden;
+}
+.rb-row .rk { font-family: var(--mono); font-weight: 800; font-size: 13px; text-align: center; color: rgba(255,255,255,.6); }
+.rb-row .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rb-row .nm em { font-style: normal; font-family: var(--mono); font-size: 10px; color: rgba(255,255,255,.45); margin-left: 5px; }
+.rb-row .sc { font-family: var(--mono); font-size: 11.5px; color: #ffd8a8; text-align: right; }
+.rb-row .sc i { font-style: normal; color: rgba(255,255,255,.4); font-size: 10px; margin-left: 3px; }
+.rb-row.empty .nm { color: rgba(255,255,255,.32); font-style: italic; }
+.rb-row.empty .sc { color: rgba(255,255,255,.25); }
+.rb-row.top { padding: 7px 8px; font-weight: 700; font-size: 13.5px; }
+.rb-row.top .rk svg { width: 22px; height: 22px; display: block; margin: 0 auto; filter: drop-shadow(0 0 6px var(--mc)); }
+.rb-row.top::after { /* 메달 광택 지나감 */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.22) 48%, transparent 62%); background-size: 260% 100%;
+  animation: sheen 4.5s ease-in-out infinite; animation-delay: var(--sd, 2s);
+}
+.rb-row.g1 { --mc: #ffd34d; background: linear-gradient(90deg, rgba(255,200,60,.30), rgba(255,200,60,.06)); border: 1px solid rgba(255,211,77,.55); }
+.rb-row.g2 { --mc: #dfe6f0; background: linear-gradient(90deg, rgba(210,220,235,.24), rgba(210,220,235,.05)); border: 1px solid rgba(223,230,240,.45); }
+.rb-row.g3 { --mc: #e0975a; background: linear-gradient(90deg, rgba(205,127,50,.28), rgba(205,127,50,.05)); border: 1px solid rgba(224,151,90,.5); }
+.rb-row.g1 .nm { color: #ffe9a3; } .rb-row.g2 .nm { color: #f1f5fb; } .rb-row.g3 .nm { color: #ffd2ad; }
+.rb-row.g1 .sc { color: #ffd34d; } .rb-row.g2 .sc { color: #e8eef7; } .rb-row.g3 .sc { color: #f0a56a; }
+.rb-row.g1 { animation: rbRow .6s cubic-bezier(.2,.8,.2,1) forwards, rbGlow 2.6s 1.8s ease-in-out infinite; }
+.rb-foot { margin-top: 8px; font-family: var(--mono); font-size: 9px; letter-spacing: .1em; color: rgba(255,230,200,.45); text-align: right; }
+@keyframes rbIn { from { opacity: 0; transform: translateY(-14px) scale(.96); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes rbRow { to { opacity: 1; transform: none; } }
+@keyframes rbLine { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@keyframes rbPulse { 0% { box-shadow: 0 0 0 0 rgba(255,90,60,.7); } 70% { box-shadow: 0 0 0 8px rgba(255,90,60,0); } 100% { box-shadow: 0 0 0 0 rgba(255,90,60,0); } }
+@keyframes rbGlow { 0%,100% { box-shadow: 0 0 0 rgba(255,211,77,0); } 50% { box-shadow: 0 0 18px rgba(255,211,77,.45); } }
+@media (max-width: 900px) { .rival-board { position: relative; top: auto; right: auto; width: auto; margin: 18px auto 0; max-width: 420px; } }
+@media (prefers-reduced-motion: reduce) { .rival-board, .rb-row, .rb-row.top::after, .rival-board::before, .rb-head .rb-pulse { animation: none !important; opacity: 1; transform: none; } }
 @keyframes artIn { from { opacity: 0; transform: rotateY(-24deg) rotateX(6deg) translateX(60px); filter: blur(8px); } to { opacity: 1; transform: rotateY(-8deg) rotateX(3deg); filter: none; } }
 @keyframes sheen { 0% { background-position: 150% 0; } 40%, 100% { background-position: -100% 0; } }
 .logo-wrap { position: relative; width: min(300px, 64vw); margin: 0 auto; aspect-ratio: 1; }
@@ -538,6 +593,12 @@ section.block::before, .fleet::before, .ticker, footer, .topbar.solid,
       <div class="keyart" id="keyart">
         <span class="corner tl"></span><span class="corner br"></span>
         <div class="frame" id="keyartFrame"><img src="img/promo_poster_single_artist_anime.jpg" alt="아크파이어 대표 이미지 — 주요 인물들" data-i18n-alt="hero.keyartAlt" /><span class="label">ARCFIRE · KEY ART</span></div>
+        <aside class="rival-board" id="rivalBoard" aria-label="숙적 랭킹 TOP 10">
+          <div class="rb-head"><span class="rb-pulse"></span><b>GLOBAL · RIVAL</b><small id="rbDate"></small></div>
+          <p class="rb-title" id="rbTitle">숙적 랭킹 TOP 10</p>
+          <ol class="rb-list" id="rbList"></ol>
+          <div class="rb-foot" id="rbFoot"></div>
+        </aside>
       </div>
     </div>
     <div class="scroll-hint">SCROLL<i></i></div>
@@ -863,6 +924,45 @@ section.block::before, .fleet::before, .ticker, footer, .topbar.solid,
   function tr(key) { var d = I18N[lang]; return d && Object.prototype.hasOwnProperty.call(d, key) ? d[key] : KO[key]; }
   var t = document.getElementById("ticker");
   function renderTicker() { var html = tr("ticker").map(function (w) { return "<span>" + w + "</span>"; }).join(""); t.innerHTML = html + html; }
+  /* ---------- ★12-24 숙적 랭킹 TOP 10 (data/rival-ranking.json · 게임 랭킹과 같은 기준 · 1일 1회 갱신) ---------- */
+  var RB_TXT = {
+    ko: { title: "숙적 랭킹 TOP 10", kills: "격추", empty: "도전자 대기 중", upd: "갱신", lv: "Lv", none: "랭킹 집계 중", aria: "숙적 랭킹 TOP 10" },
+    en: { title: "Rival Ranking TOP 10", kills: "KILLS", empty: "Awaiting challenger", upd: "Updated", lv: "Lv", none: "Ranking is being tallied", aria: "Rival ranking top 10" },
+    ja: { title: "宿敵ランキング TOP 10", kills: "撃墜", empty: "挑戦者 募集中", upd: "更新", lv: "Lv", none: "ランキング集計中", aria: "宿敵ランキング TOP 10" }
+  };
+  var MEDAL = function (c1, c2) {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="m' + c1.slice(1) + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/></linearGradient></defs>' +
+      '<path d="M7 2h4l1 5-3 2zM17 2h-4l-1 5 3 2z" fill="' + c2 + '" opacity=".85"/>' +
+      '<circle cx="12" cy="15" r="7" fill="url(#m' + c1.slice(1) + ')" stroke="rgba(255,255,255,.55)" stroke-width=".8"/>' +
+      '<path d="M12 10.6l1.35 2.75 3.03.44-2.19 2.13.52 3.02L12 17.5l-2.71 1.44.52-3.02-2.19-2.13 3.03-.44z" fill="rgba(255,255,255,.85)"/></svg>';
+  };
+  var CROWN = '<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="mcr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#e6a417"/></linearGradient></defs><path d="M3 8l4.5 3.5L12 4l4.5 7.5L21 8l-2 11H5z" fill="url(#mcr)" stroke="rgba(255,255,255,.6)" stroke-width=".8"/><circle cx="12" cy="14.5" r="1.8" fill="#ff5a3c"/></svg>';
+  var ICONS = [CROWN, MEDAL("#f4f8ff", "#9aa6b8"), MEDAL("#f3b57c", "#a8602a")];
+  var rivalData = null;
+  function escHtml(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function renderRival() {
+    var list = document.getElementById("rbList"); if (!list) return;
+    var T = RB_TXT[lang] || RB_TXT.en, top = (rivalData && rivalData.top) || [], html = "";
+    document.getElementById("rbTitle").textContent = T.title;
+    document.getElementById("rivalBoard").setAttribute("aria-label", T.aria);
+    for (var i = 0; i < 10; i++) {
+      var r = top[i], cls = "rb-row" + (i < 3 ? " top g" + (i + 1) : "") + (r ? "" : " empty");
+      var rk = i < 3 ? ICONS[i] : String(i + 1);
+      html += '<li class="' + cls + '" style="animation-delay:' + (1.5 + i * 0.09).toFixed(2) + 's' + (i < 3 ? ';--sd:' + (2.4 + i * 0.6) + 's' : '') + '">' +
+        '<span class="rk">' + rk + '</span>' +
+        (r ? '<span class="nm">' + escHtml(r.nickname) + '<em>' + T.lv + r.level + '</em></span><span class="sc">' + r.kills + '<i>' + T.kills + '</i></span>'
+           : '<span class="nm">' + T.empty + '</span><span class="sc">—</span>') + '</li>';
+    }
+    list.innerHTML = html;
+    var d = rivalData && rivalData.updatedAt ? new Date(rivalData.updatedAt) : null;
+    document.getElementById("rbDate").textContent = d && !isNaN(d) ? d.toISOString().slice(0, 10) : "";
+    document.getElementById("rbFoot").textContent = d && !isNaN(d) ? T.upd + " " + d.toLocaleString(lang === "ko" ? "ko-KR" : lang === "ja" ? "ja-JP" : "en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : (rivalData ? "" : T.none);
+  }
+  fetch("data/rival-ranking.json?d=" + new Date().toISOString().slice(0, 10), { cache: "no-cache" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) { if (j && Array.isArray(j.top)) { rivalData = j; renderRival(); } })
+    .catch(function () {});
+
   function applyLang(next, remember) {
     lang = LANGS.indexOf(next) >= 0 ? next : "ko";
     document.documentElement.lang = lang;
@@ -879,6 +979,7 @@ section.block::before, .fleet::before, .ticker, footer, .topbar.solid,
     document.querySelector('meta[name="description"]').content = tr("meta.desc");
     document.querySelector('meta[property="og:description"]').content = tr("meta.og");
     renderTicker();
+    renderRival();
     if (videoMissing) document.getElementById("soon").textContent = tr("gp.noVideo");
     if (remember) {
       try { localStorage.setItem("arcfire_lang", lang); } catch (e) {}
