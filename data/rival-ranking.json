@@ -1,22 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:36:26.479Z",
- "total": 2,
- "top": [
-  {
-   "rank": 1,
-   "nickname": "엄스7",
-   "level": 45,
-   "kills": 168,
-   "deaths": 20,
-   "battles": 188
-  },
-  {
-   "rank": 2,
-   "nickname": "tester2009",
-   "level": 21,
-   "kills": 2,
-   "deaths": 0,
-   "battles": 2
-  }
- ]
+ "updatedAt": "2026-12-29T18:45:22.567Z",
+ "total": 0,
+ "top": []
 }
