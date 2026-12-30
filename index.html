@@ -508,6 +508,48 @@ footer { background: var(--t-head); border-top-color: var(--t-head-2); color: #9
 footer a { color: #DDE1E8; }
 footer a:hover { color: #fff; }
 
+footer.site-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  text-align: center;
+  background: #07080c;
+  border-top: 1px solid rgba(255,255,255,.08);
+  color: #c8cdd8;
+  padding: 48px var(--gutter) calc(env(safe-area-inset-bottom, 0px) + 40px);
+}
+footer.site-foot a { color: #e8ebf2; text-decoration: none; }
+footer.site-foot a:hover { color: #fff; }
+.foot-store { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.store-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-width: 168px; padding: 8px 14px 8px 12px;
+  border: 1px solid rgba(255,255,255,.55); border-radius: 8px;
+  background: #000; color: #fff;
+}
+.store-badge svg { width: 28px; height: 28px; flex: none; }
+.store-badge small { display: block; font-size: 10px; letter-spacing: .04em; color: #cfd3dc; }
+.store-badge b { display: block; font-size: 16px; font-weight: 600; line-height: 1.15; }
+.foot-tag { margin: 0; color: #d5d9e2; font-size: 14px; }
+.foot-social { display: flex; gap: 22px; align-items: center; justify-content: center; }
+.foot-social a {
+  display: grid; place-items: center;
+  width: 28px; height: 28px; color: #f2f4f8;
+}
+.foot-social svg { width: 22px; height: 22px; }
+.foot-links {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 10px 28px; max-width: 520px;
+  font-size: 15px; font-weight: 600;
+}
+.foot-copy {
+  margin: 4px 0 0; max-width: 420px;
+  color: #9aa1b2; font-size: 12px; line-height: 1.55;
+}
+.foot-mini { margin: 0; color: #7d8496; font-size: 12px; }
+.foot-mini a { color: #b7bdcb; }
+
 /* ---------- 선 패턴(튀지 않게 · 글자 영역은 거의 비게) ---------- */
 /* 섹션 시트: 벌집 — 위쪽에서 아래로 사라짐 */
 section.block, .fleet {
@@ -732,9 +774,47 @@ section.block::before, .fleet::before, .ticker, footer, .topbar.solid,
     </div>
   </section>
 
-  <footer>
-    <span data-i18n="foot.copy">© ARCFIRE · 싱글플레이 우주 전략</span>
-    <span><a href="wiki.html" data-i18n-href="wiki.html" data-i18n="foot.wiki">위키</a> · <a href="community.html" data-i18n-href="community.html" data-i18n="foot.community">커뮤니티</a> · <a href="#top" data-i18n="foot.top">맨 위로</a></span>
+  <footer class="site-foot">
+    <div class="foot-store">
+      <div class="store-badge" aria-label="Google Play 출시 준비 중">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.6.6-.6 1.1v17.2c0 .5.3.9.6 1.1l9.7-9.7L3.6 2.3zm11.1 8.3 2.5-2.5-11-6.3 8.5 8.8zm3.6-2.1-2.8 2.8 2.8 2.8 3.2-1.8c.9-.5.9-1.9 0-2.4l-3.2-1.4zM6.2 21.9l11-6.3-2.5-2.5-8.5 8.8z"/></svg>
+        <span>
+          <small data-i18n="foot.storeSmall">출시 준비 중</small>
+          <b data-i18n="foot.storeName">Google Play</b>
+        </span>
+      </div>
+      <p class="foot-tag" data-i18n="foot.tag">무료로 시작. 오프라인에서도 플레이.</p>
+    </div>
+    <nav class="foot-social" aria-label="공식 채널">
+      <a href="https://youtube.com/@karinaforever8654?si=VfE76IMatM9Wz5gM" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.3 3.5-6.3 3.5z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@arcfire2" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.5 3h2.1c.2 1.6 1.1 3.1 2.5 4 .8.5 1.7.8 2.7.9v2.2a7.3 7.3 0 0 1-4.1-1.3v6.7A6.5 6.5 0 1 1 9.8 9.1v2.3a4.2 4.2 0 1 0 2.9 4V3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/arcfire_official" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm10.2 1.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/nfloyd.vrgame.development/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg>
+      </a>
+      <a href="https://discord.gg/gKgaJmj3g" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.3 5.2A17 17 0 0 0 15.1 4l-.3.6a15.4 15.4 0 0 1 3.7 1.2 12.6 12.6 0 0 0-10.9 0A15 15 0 0 1 11.3 4.6L11 4a17 17 0 0 0-4.2 1.2C4.2 9.1 3.5 12.9 3.8 16.6A16.8 16.8 0 0 0 8.7 19l.7-1.1a10.7 10.7 0 0 1-1.7-.8l.4-.3a12 12 0 0 0 10 0l.4.3a10.6 10.6 0 0 1-1.7.8L17.5 19a16.8 16.8 0 0 0 4.9-2.4c.4-4.3-.7-8-3.1-11.4zM9.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm4.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+      </a>
+    </nav>
+    <nav class="foot-links" aria-label="안내">
+      <a href="growth.html" data-i18n-href="growth.html" data-i18n="foot.growth">성장 곡선</a>
+      <a href="community.html" data-i18n-href="community.html" data-i18n="foot.support">지원</a>
+      <a href="https://nfloydlabs.dothome.co.kr/notice2" target="_blank" rel="noopener noreferrer" data-i18n="foot.privacy">개인정보처리방침</a>
+      <a href="https://nfloydlabs.dothome.co.kr/notice2" target="_blank" rel="noopener noreferrer" data-i18n="foot.terms">이용약관</a>
+      <a href="https://nfloydlabs.dothome.co.kr/notice2" target="_blank" rel="noopener noreferrer" data-i18n="foot.delete">데이터 삭제</a>
+    </nav>
+    <p class="foot-copy" data-i18n="foot.copy">© 2026 엔플로이드랩스 주식회사. All rights reserved. 게임의 그림·음악·글은 복사하거나 다시 나누어 배포할 수 없습니다.</p>
+    <p class="foot-mini">
+      <a href="wiki.html" data-i18n-href="wiki.html" data-i18n="foot.wiki">위키</a>
+      ·
+      <a href="#top" data-i18n="foot.top">맨 위로</a>
+    </p>
   </footer>
 </div>
 
@@ -842,7 +922,11 @@ section.block::before, .fleet::before, .ticker, footer, .topbar.solid,
       "fin.h2": "The galaxy awaits your voyage",
       "fin.lead": "Lore, factions, ships, weapons and the economy — the full story lives in the game wiki.",
       "fin.wiki": "Open the game wiki", "fin.community": "Community",
-      "foot.copy": "© ARCFIRE · Single-player space strategy",
+      "foot.storeSmall": "Coming soon", "foot.storeName": "Google Play",
+      "foot.tag": "Free to start. Plays offline.",
+      "foot.growth": "Growth curve", "foot.support": "Support",
+      "foot.privacy": "Privacy policy", "foot.terms": "Terms of use", "foot.delete": "Delete your data",
+      "foot.copy": "© 2026 Nfloyd Labs Inc. All rights reserved. The game's art, music and text may not be copied, downloaded for reuse, or redistributed.",
       "foot.wiki": "Wiki", "foot.community": "Community", "foot.top": "Back to top",
       "ticker": ["An AI-run galaxy", "4 factions", "Real-time orbital combat", "Trade · Economy", "120 weapons", "324 captains", "Planet development", "Build your own nation", "Stella Aris"],
       "typed": ["Captain, we're connected. Prices across the galaxy moved sharply today.", "Pirate signals are up on the Vega lanes. Going without an escort is risky.", "Losing isn't the end. Let's find the next move together."]
@@ -889,7 +973,11 @@ section.block::before, .fleet::before, .ticker, footer, .topbar.solid,
       "fin.h2": "銀河が、<br />あなたの航海を待っている",
       "fin.lead": "世界観・勢力・艦船・武器・経済まで、詳しくはゲームWiki（英語版）にまとめています。",
       "fin.wiki": "ゲームWikiを開く", "fin.community": "コミュニティ",
-      "foot.copy": "© ARCFIRE · シングルプレイ宇宙戦略",
+      "foot.storeSmall": "公開準備中", "foot.storeName": "Google Play",
+      "foot.tag": "無料で開始。オフラインでもプレイ。",
+      "foot.growth": "成長曲線", "foot.support": "サポート",
+      "foot.privacy": "プライバシーポリシー", "foot.terms": "利用規約", "foot.delete": "データ削除",
+      "foot.copy": "© 2026 Nfloyd Labs Inc. All rights reserved. ゲームの絵・音楽・文章は複製、再利用のためのダウンロード、再配布できません。",
       "foot.wiki": "Wiki", "foot.community": "コミュニティ", "foot.top": "トップへ",
       "ticker": ["AIが動かす銀河", "4大勢力", "リアルタイム軌道戦闘", "交易・経済", "119種の武装", "324人の艦長", "惑星開発", "独立国の建国", "ステラ・アリス"],
       "typed": ["艦長、接続しました。今日は銀河の相場が大きく動いています。", "ベガ航路で海賊の信号が増えています。護衛なしでは危険です。", "負けても終わりじゃありません。次の一手を一緒に探しましょう。"]
