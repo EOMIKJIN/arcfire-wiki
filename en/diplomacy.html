@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Diplomacy · Trade · ARCFIRE Wiki</title>
+<meta name="description" content="Envoys, intimacy, the diplomatic trade window, 100 origin trade goods, and diplomatic gifts" />
+<link rel="alternate" hreflang="ko" href="https://eomikjin.github.io/arcfire-wiki/diplomacy.html" />
+<link rel="alternate" hreflang="en" href="https://eomikjin.github.io/arcfire-wiki/en/diplomacy.html" />
+<link rel="alternate" hreflang="x-default" href="https://eomikjin.github.io/arcfire-wiki/diplomacy.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body data-page="diplomacy">
+
+<header class="site-header">
+  <button class="nav-toggle" type="button" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="brand" href="wiki.html"><span class="mark">✦</span> ARCFIRE <span class="sub">Game Wiki</span></a>
+  <div class="site-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="text" placeholder="Search ships, weapons, factions, skills…" autocomplete="off" />
+    <div class="search-hits"></div>
+  </div>
+  <button class="theme-toggle" type="button" aria-label="Toggle theme"></button>
+</header>
+<div class="sidebar-scrim"></div>
+
+<div class="shell">
+    <nav class="sidebar">
+    <div class="sidebar-group">
+      <h5>Start</h5>
+      <a href="../index.html?lang=en" class="to-landing"><span class="dot"></span>Game Overview</a>
+      <a href="wiki.html" data-page="index"><span class="dot"></span>Home</a>
+    </div>
+    <div class="sidebar-group">
+      <h5>World</h5>
+      <a href="world.html" data-page="world"><span class="dot"></span>Setting · ArcCore</a>
+      <a href="factions.html" data-page="factions"><span class="dot"></span>The Four Factions</a>
+      <a href="diplomacy.html" data-page="diplomacy" class="active"><span class="dot"></span>Diplomacy · Trade</a>
+      <a href="galaxy.html" data-page="galaxy"><span class="dot"></span>Galaxy · Planets</a>
+      <a href="story.html" data-page="story"><span class="dot"></span>Story · Missions</a>
+    </div>
+    <div class="sidebar-group">
+      <h5>Power</h5>
+      <a href="ships.html" data-page="ships"><span class="dot"></span>Ships</a>
+      <a href="enemies.html" data-page="enemies"><span class="dot"></span>Enemy Ships</a>
+      <a href="weapons.html" data-page="weapons"><span class="dot"></span>Weapons</a>
+      <a href="skills.html" data-page="skills"><span class="dot"></span>Skills</a>
+      <a href="items.html" data-page="items"><span class="dot"></span>Items · Upgrades</a>
+      <a href="loot.html" data-page="loot"><span class="dot"></span>Combat Drops</a>
+    </div>
+    <div class="sidebar-group">
+      <h5>Systems</h5>
+      <a href="economy.html" data-page="economy"><span class="dot"></span>Economy</a>
+      <a href="planetdev.html" data-page="planetdev"><span class="dot"></span>Planet Development</a>
+      <a href="combat.html" data-page="combat"><span class="dot"></span>Combat · Conflict</a>
+      <a href="arccore.html" data-page="arccore"><span class="dot"></span>ArcCore AI</a>
+      <a href="social.html" data-page="social"><span class="dot"></span>Bar · Captains · Player</a>
+      <a href="growth.html" data-page="growth"><span class="dot"></span>Growth Curve</a>
+      <a href="ui.html" data-page="ui"><span class="dot"></span>Game UI</a>
+      <a href="shop.html" data-page="shop"><span class="dot"></span>Shop · Season Pass</a>
+      <a href="hell.html" data-page="hell"><span class="dot"></span>Hell Mode</a>
+    </div>
+    <div class="sidebar-group">
+      <h5>Community</h5>
+      <a href="community.html" data-page="community"><span class="dot"></span>Community Board</a>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="content-wrap">
+    <article class="content">
+      <div class="eyebrow">World · Diplomacy</div>
+      <h1 class="page-title">Diplomacy · Trade</h1>
+      <p class="page-lede">Trade and agendas with Crimson, Mercurium and Aurelium envoys. Exchange ratios, origin goods and gift values follow the current tables.</p>
+
+      <div class="callout note">
+        <strong>Five separate paths</strong>
+        Diplomacy is not one trade button. Envoy visits open five different exchanges: the diplomatic trade window, bulk cargo, exchange agendas, resource demands, and wartime market blocks. This is local play with AI envoys, not live trading with other players.
+      </div>
+
+      <h2 id="who">Who you deal with</h2>
+      <p>Envoys come from the <strong>Crimson Legion</strong>, the <strong>Mercurium Coalition</strong> and the <strong>Aurelium Guild</strong>. The player’s independent nation talks with them. Stellium itself does not send this envoy trade window. A second nation will not make first contact until intimacy with one already-met nation is at least 2.</p>
+      <p>Intimacy runs 0–4. Level 0 is a greeting only. Level 1 opens introduction and diplomatic trade. Level 2 opens bulk cargo, funds, materials and resource demands. Level 3 opens support, culture and technology. Level 4 opens reverse support. Mercurium and Aurelium also have a consent-annex agenda at intimacy 3. The Crimson table has no such row.</p>
+
+      <h2 id="trade-window">1. Diplomatic trade window</h2>
+      <p>Opens at intimacy 1. While the envoy ship is in the system you can request trade from the day’s agenda, or from the ship info menu if today’s agenda was something else. Trade is once per nation per in-game day. If you are at war with that nation, the request is refused and the day’s chance is not spent.</p>
+      <p>At intimacy 1 the envoy brings a trade agenda 35% of the time; otherwise the visit is an introduction. You can still request trade from the info menu.</p>
+      <h3>Crimson acceptance</h3>
+      <p>Mercurium and Aurelium open the window when you ask. Crimson rolls acceptance:</p>
+      <p><code>p = 10 + intimacy×15 + intervention×0.3 + Stellium–Crimson relation bonus</code></p>
+      <p>Relation bonus: war −20 · hostile −10 · tension 0 · neutral +10 · trade +20 · ally +30. The result is clamped to 0–100. The same in-game day and planet give the same result. A refusal still spends that day’s request.</p>
+      <h3>What is on the table</h3>
+      <ul>
+        <li><strong>You give:</strong> cargo with a mapped trade category, credits, and at most one diplomatic gift. Visible give-lines: 6 at intimacy 0–1, 7 at 2, 8 at 3–4.</li>
+        <li><strong>The envoy offers:</strong> only that nation’s origin route goods. No copies of diplomatic gifts. Offer lines: 3 / 3 / 4 / 5 / 6 by intimacy 0–4. Max quantity per line: 20 / 20 / 25 / 30 / 40. From intimacy 3 the last line is that nation’s highest-priced origin good. The envoy does not offer credits.</li>
+      </ul>
+      <h3>Exchange ratio</h3>
+      <p>Received value cannot exceed given value × the ratio. Giving more and taking less is allowed. Leftover room is discarded.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Intimacy</th><th class="num">Ratio</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="num">0.875</td><td>Give 100, take at most 87</td></tr>
+          <tr><td>2</td><td class="num">0.95</td><td>Give 100, take at most 95</td></tr>
+          <tr><td>3</td><td class="num">1.00</td><td>Even value. Lowered from 1.025 on 12-25</td></tr>
+          <tr><td>4</td><td class="num">1.00</td><td>Even value. Lowered from 1.1 on 12-25</td></tr>
+        </tbody>
+      </table></div>
+      <p>The window itself does not create a profit. Any later gain comes only from selling received goods at a trade port, whose sell price can differ from the window’s base price.</p>
+      <p>Handing over a diplomatic gift removes it from cargo and turns off the effect that required holding it. Gifts are not reissued. Returning a nation’s own gift, or handing a Crimson gift to the south or north, moves the conflict-intervention score. Ordinary goods and credits do not.</p>
+
+      <h2 id="bulk">2. Bulk cargo</h2>
+      <p>From intimacy 2. Quantity cap 40. Provisional unit price 120 credits, paid at the next noon. Holding that nation’s trade accord at intimacy 2+ raises the cap by 1.5×, to 60. The screen asks how much cargo to hand over. The current settlement records the quantity and pays credits at noon.</p>
+
+      <h2 id="exchange">3. Exchange agendas</h2>
+      <p>Accepted at once; numbers arrive at the next noon, once. Only the last pending agenda per nation is kept.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Agenda</th><th>Intimacy</th><th>At noon</th></tr></thead>
+        <tbody>
+          <tr><td>Funds</td><td>2</td><td>Credits +3,000 (provisional)</td></tr>
+          <tr><td>Materials</td><td>2</td><td>That system’s resource R +1</td></tr>
+          <tr><td>Culture</td><td>3</td><td>Technology T +1</td></tr>
+          <tr><td>Technology</td><td>3</td><td>Technology T +1</td></tr>
+        </tbody>
+      </table></div>
+      <p>Noon gains stay inside the resident-citizen cap. The materials agenda currently settles as R +1; the give-and-take of cargo moved to the diplomatic trade window.</p>
+
+      <h2 id="demand">4. Resource demand</h2>
+      <p>From intimacy 2, half of practical agendas. After a refusal the demand stays away for 3 days. The envoy asks for cargo or credits. Item demands are quantity 8: you pay what you hold, and the shortfall is charged at base price. A Crimson diplomatic-gift demand is quantity 1 and cannot be paid in credits. Accepting removes goods or credits on the spot. There is no noon reward. Conditional accept starts at intimacy 3. Intimacy itself does not rise from a demand.</p>
+
+      <h2 id="war">5. War and ordinary markets</h2>
+      <p>Hostility 80 starts a war; 40 or below ends it. While at war with a nation, diplomatic trade with that nation is blocked. Separately, buy and sell at a trade port are blocked when the planet is held by a Mercurium or Aurelium seed clan and you are at war with that nation. A planet already held by Stellium is not blocked by this check. Crimson-held planets are not in this market-block mapping. War with Crimson still blocks Crimson diplomatic trade.</p>
+
+      <h2 id="gifts">Diplomatic gifts and trade value</h2>
+      <p>Twelve gifts, four per nation. They cannot be sold at a trade port (<code>basePrice</code> 0). In the diplomatic trade window they can be handed over at the provisional values below. Holding a gift is what keeps its effect on. See also <a href="items.html#diplomacy">Items</a>.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Gift</th><th class="num">Window value</th><th>Effect while held</th></tr></thead>
+        <tbody>
+        <tr><td>Crimson-Sealed Credentials</td><td class="num">3,000</td><td>While carried, this nation's envoys visit your system more often.</td></tr>
+        <tr><td>Wartime Commercial Pact</td><td class="num">6,000</td><td>While carried, the cap on bulk cargo deals with this nation rises 1.5x.</td></tr>
+        <tr><td>Crimson Victory Monument</td><td class="num">9,000</td><td>A monument stays in the orbit where it was granted: +1 core at noon there, and it absorbs one intimacy drop.</td></tr>
+        <tr><td>Legion Navy Insignia</td><td class="num">12,000</td><td>While carried, rewards for reverse-support waves fought for this nation increase.</td></tr>
+        <tr><td>Mercurium Embassy Credentials</td><td class="num">3,000</td><td>While carried, this nation's envoys visit your system more often.</td></tr>
+        <tr><td>Southern Commercial Pact</td><td class="num">6,000</td><td>While carried, the cap on bulk cargo deals with this nation rises 1.5x.</td></tr>
+        <tr><td>Quicksilver Route Monument</td><td class="num">9,000</td><td>A monument stays in the orbit where it was granted: +1 core at noon there, and it absorbs one intimacy drop.</td></tr>
+        <tr><td>Coalition Merchant Fleet Insignia</td><td class="num">12,000</td><td>While carried, rewards for reverse-support waves fought for this nation increase.</td></tr>
+        <tr><td>Aurelium Scholar Credentials</td><td class="num">3,000</td><td>While carried, this nation's envoys visit your system more often.</td></tr>
+        <tr><td>Northern Commercial Pact</td><td class="num">6,000</td><td>While carried, the cap on bulk cargo deals with this nation rises 1.5x.</td></tr>
+        <tr><td>Golden Spire of Knowledge</td><td class="num">9,000</td><td>A monument stays in the orbit where it was granted: +1 core at noon there, and it absorbs one intimacy drop.</td></tr>
+        <tr><td>Guild Warden Insignia</td><td class="num">12,000</td><td>While carried, rewards for reverse-support waves fought for this nation increase.</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li>Credential (intimacy 1): that nation’s envoys visit more often. Does not change the trade ratio.</li>
+        <li>Trade accord (intimacy 2): bulk-cargo cap ×1.5. Does not change the trade ratio.</li>
+        <li>Monument (intimacy 3): noon core +1 in the system where it was granted, and it absorbs one intimacy drop.</li>
+        <li>Insignia (intimacy 4): larger rewards for reverse-support waves fought for that nation.</li>
+      </ul>
+
+      <h2 id="goods">Origin trade goods — 100 items</h2>
+      <p>The envoy’s offer list is drawn only from that nation’s origin route goods. Counts: Crimson 52, Stellium-origin 30, Aurelium 12, Mercurium 6. Mercurium has only six origin goods, so at intimacy 4 the six offer lines can be the whole list. Prices below are <code>basePrice</code>, the value used in the trade window.</p>
+      <h3 id="goods-f3">Crimson origin · 52</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>Item</th><th>Category</th><th>Destination</th><th class="num">Base price</th></tr></thead><tbody>
+        <tr><td>Freshwater Concentrate</td><td>food</td><td>F4</td><td class="num">102</td></tr>
+        <tr><td>Synthetic Protein Blocks</td><td>food</td><td>F4</td><td class="num">138</td></tr>
+        <tr><td>Bio Fertilizer</td><td>food</td><td>F4</td><td class="num">172</td></tr>
+        <tr><td>Hydroponic Vitamins</td><td>food</td><td>F4</td><td class="num">244</td></tr>
+        <tr><td>Cultured Liquid Meat</td><td>food</td><td>F4</td><td class="num">286</td></tr>
+        <tr><td>Compressed Waste Block</td><td>mineral</td><td>F4</td><td class="num">360</td></tr>
+        <tr><td>Nano Welding Rods</td><td>mineral</td><td>F1</td><td class="num">424</td></tr>
+        <tr><td>Refined Carbon Panels</td><td>mineral</td><td>F1</td><td class="num">920</td></tr>
+        <tr><td>Anti-Corrosion Paint</td><td>mineral</td><td>F1</td><td class="num">1,080</td></tr>
+        <tr><td>Plasma Rounds</td><td>weapon</td><td>F1</td><td class="num">1,867</td></tr>
+        <tr><td>Gravity-Stable Tea</td><td>luxury</td><td>F4</td><td class="num">2,867</td></tr>
+        <tr><td>High-Pressure Steam Valve</td><td>mineral</td><td>F1</td><td class="num">3,665</td></tr>
+        <tr><td>Semiconductor Rectifier</td><td>tech</td><td>F1</td><td class="num">5,052</td></tr>
+        <tr><td>Virtual Experience Memory</td><td>luxury</td><td>F4</td><td class="num">5,513</td></tr>
+        <tr><td>Neural Stimulant Perfume</td><td>luxury</td><td>F4</td><td class="num">6,229</td></tr>
+        <tr><td>AI Pet</td><td>luxury</td><td>F4</td><td class="num">8,175</td></tr>
+        <tr><td>Diamond Coating</td><td>mineral</td><td>F1</td><td class="num">8,484</td></tr>
+        <tr><td>Deep-Sea Pearl Powder</td><td>luxury</td><td>F4</td><td class="num">8,786</td></tr>
+        <tr><td>Solid Oxide Cell</td><td>tech</td><td>F1</td><td class="num">9,584</td></tr>
+        <tr><td>Hologram Sculpture</td><td>luxury</td><td>F4</td><td class="num">10,582</td></tr>
+        <tr><td>Alien Plant Specimen</td><td>luxury</td><td>F4</td><td class="num">11,572</td></tr>
+        <tr><td>Superconducting String Instrument</td><td>luxury</td><td>F4</td><td class="num">12,209</td></tr>
+        <tr><td>Liquid Metal Craft</td><td>luxury</td><td>F4</td><td class="num">13,975</td></tr>
+        <tr><td>Satellite Comm Router</td><td>tech</td><td>F4</td><td class="num">14,492</td></tr>
+        <tr><td>Laser Lens</td><td>tech</td><td>F1</td><td class="num">15,186</td></tr>
+        <tr><td>Ultra-High Capacitor</td><td>tech</td><td>F4</td><td class="num">16,059</td></tr>
+        <tr><td>Ancient Fossil Replica</td><td>luxury</td><td>F4</td><td class="num">18,665</td></tr>
+        <tr><td>Neural Control Module</td><td>tech</td><td>F4</td><td class="num">19,296</td></tr>
+        <tr><td>Optical Sensor Array</td><td>tech</td><td>F4</td><td class="num">20,842</td></tr>
+        <tr><td>Autonav Chipset</td><td>tech</td><td>F4</td><td class="num">22,892</td></tr>
+        <tr><td>Crypto Compute Unit</td><td>tech</td><td>F4</td><td class="num">24,628</td></tr>
+        <tr><td>Wireless Power Transmitter</td><td>tech</td><td>F4</td><td class="num">28,332</td></tr>
+        <tr><td>Endangered Species Clone Egg</td><td>contraband</td><td>F4</td><td class="num">28,669</td></tr>
+        <tr><td>Shield Belt</td><td>weapon</td><td>F4</td><td class="num">32,232</td></tr>
+        <tr><td>Radioisotope Fuel</td><td>mineral</td><td>F4</td><td class="num">34,221</td></tr>
+        <tr><td>Ship Armor Plate</td><td>weapon</td><td>F4</td><td class="num">40,287</td></tr>
+        <tr><td>Plasma Core</td><td>tech</td><td>F4</td><td class="num">41,000</td></tr>
+        <tr><td>Acceleration Rail</td><td>weapon</td><td>F4</td><td class="num">47,035</td></tr>
+        <tr><td>Nano Assembler</td><td>tech</td><td>F4</td><td class="num">52,591</td></tr>
+        <tr><td>Guided Missile</td><td>weapon</td><td>F4</td><td class="num">70,813</td></tr>
+        <tr><td>Black Market Key</td><td>contraband</td><td>F4</td><td class="num">86,834</td></tr>
+        <tr><td>ECM Device</td><td>weapon</td><td>F1</td><td class="num">90,167</td></tr>
+        <tr><td>Antimatter Container</td><td>mineral</td><td>F4</td><td class="num">93,015</td></tr>
+        <tr><td>Space Mine</td><td>weapon</td><td>F1</td><td class="num">122,378</td></tr>
+        <tr><td>Atmosphere Scrubber</td><td>tech</td><td>F4</td><td class="num">136,637</td></tr>
+        <tr><td>Gravity Generator</td><td>tech</td><td>F1</td><td class="num">181,084</td></tr>
+        <tr><td>Planetary Map Data</td><td>contraband</td><td>F1</td><td class="num">186,590</td></tr>
+        <tr><td>Corporate Secret Data</td><td>contraband</td><td>F4</td><td class="num">234,450</td></tr>
+        <tr><td>Alien Relic Fragment</td><td>contraband</td><td>F2</td><td class="num">260,400</td></tr>
+        <tr><td>Portable Nuke</td><td>weapon</td><td>F4</td><td class="num">302,759</td></tr>
+        <tr><td>Gene Blueprint</td><td>contraband</td><td>F4</td><td class="num">360,177</td></tr>
+        <tr><td>Prototype Chip</td><td>contraband</td><td>F1</td><td class="num">460,107</td></tr>
+      </tbody></table></div>
+      <h3 id="goods-f2">Mercurium origin · 6</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>Item</th><th>Category</th><th>Destination</th><th class="num">Base price</th></tr></thead><tbody>
+        <tr><td>Solid Processed Oxygen</td><td>food</td><td>F1</td><td class="num">850</td></tr>
+        <tr><td>Aerospace Aluminum Plate</td><td>mineral</td><td>F1</td><td class="num">2,943</td></tr>
+        <tr><td>Servo Motor Controller</td><td>tech</td><td>F3</td><td class="num">4,510</td></tr>
+        <tr><td>Industrial Carbon Tubes</td><td>mineral</td><td>F1</td><td class="num">6,596</td></tr>
+        <tr><td>Biometric Scanner</td><td>tech</td><td>F3</td><td class="num">7,990</td></tr>
+        <tr><td>Solar Panels</td><td>tech</td><td>F3</td><td class="num">12,614</td></tr>
+      </tbody></table></div>
+      <h3 id="goods-f4">Aurelium origin · 12</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>Item</th><th>Category</th><th>Destination</th><th class="num">Base price</th></tr></thead><tbody>
+        <tr><td>Atmosphere Scrub Moss</td><td>food</td><td>F3</td><td class="num">124</td></tr>
+        <tr><td>Medical Bandages</td><td>food</td><td>F3</td><td class="num">186</td></tr>
+        <tr><td>Nano Silk Fabric</td><td>luxury</td><td>F3</td><td class="num">4,515</td></tr>
+        <tr><td>Nebula Nectar</td><td>luxury</td><td>F3</td><td class="num">7,525</td></tr>
+        <tr><td>Wireless Charging Station</td><td>tech</td><td>F3</td><td class="num">18,765</td></tr>
+        <tr><td>Quantum Processor</td><td>tech</td><td>F3</td><td class="num">24,600</td></tr>
+        <tr><td>Electromagnetic Field Generator</td><td>tech</td><td>F3</td><td class="num">33,168</td></tr>
+        <tr><td>Comm Encryptor</td><td>tech</td><td>F3</td><td class="num">59,421</td></tr>
+        <tr><td>Tactical Drone Frame</td><td>weapon</td><td>F3</td><td class="num">99,803</td></tr>
+        <tr><td>Powered Exoskeleton</td><td>weapon</td><td>F3</td><td class="num">141,646</td></tr>
+        <tr><td>Laser Oscillator</td><td>weapon</td><td>F3</td><td class="num">191,838</td></tr>
+        <tr><td>Warp Core Prototype</td><td>tech</td><td>F3</td><td class="num">751,520</td></tr>
+      </tbody></table></div>
+      <h3 id="goods-f1">Stellium origin · 30</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>Item</th><th>Category</th><th>Destination</th><th class="num">Base price</th></tr></thead><tbody>
+        <tr><td>Synthetic Fermentation Enzyme</td><td>food</td><td>F3</td><td class="num">341</td></tr>
+        <tr><td>Concentrated Nutrient Capsules</td><td>food</td><td>F3</td><td class="num">482</td></tr>
+        <tr><td>Liquid Nitrogen Coolant</td><td>mineral</td><td>F3</td><td class="num">520</td></tr>
+        <tr><td>Hybrid Seeds</td><td>food</td><td>F2</td><td class="num">703</td></tr>
+        <tr><td>Organic Grain</td><td>food</td><td>F3</td><td class="num">784</td></tr>
+        <tr><td>Detox Nano Syrup</td><td>food</td><td>F3</td><td class="num">949</td></tr>
+        <tr><td>Heat-Resistant Glass Fiber</td><td>mineral</td><td>F3</td><td class="num">1,144</td></tr>
+        <tr><td>Cryogenic Oxygen</td><td>food</td><td>F3</td><td class="num">1,201</td></tr>
+        <tr><td>Photosynthesis Booster</td><td>food</td><td>F3</td><td class="num">1,204</td></tr>
+        <tr><td>Reinforced Polymer Alloy</td><td>mineral</td><td>F3</td><td class="num">1,465</td></tr>
+        <tr><td>High-Strength Ceramics</td><td>mineral</td><td>F3</td><td class="num">1,480</td></tr>
+        <tr><td>Artificial Blood Packs</td><td>food</td><td>F2</td><td class="num">1,843</td></tr>
+        <tr><td>Concentrated Hydrogen</td><td>mineral</td><td>F3</td><td class="num">2,143</td></tr>
+        <tr><td>Superconducting Wire</td><td>mineral</td><td>F3</td><td class="num">2,185</td></tr>
+        <tr><td>Radiation Shield Brick</td><td>mineral</td><td>F3</td><td class="num">2,343</td></tr>
+        <tr><td>Concentrated Spice</td><td>food</td><td>F3</td><td class="num">2,404</td></tr>
+        <tr><td>Cell Regeneration Ointment</td><td>food</td><td>F3</td><td class="num">2,408</td></tr>
+        <tr><td>Power Adapter</td><td>tech</td><td>F3</td><td class="num">2,659</td></tr>
+        <tr><td>Precision Hydraulic Cylinder</td><td>mineral</td><td>F3</td><td class="num">3,264</td></tr>
+        <tr><td>Graphene Battery</td><td>tech</td><td>F3</td><td class="num">3,622</td></tr>
+        <tr><td>Titanium Reinforcement</td><td>mineral</td><td>F3</td><td class="num">5,487</td></tr>
+        <tr><td>Weather Sensor</td><td>tech</td><td>F3</td><td class="num">6,087</td></tr>
+        <tr><td>Fusion Cell</td><td>mineral</td><td>F3</td><td class="num">6,607</td></tr>
+        <tr><td>High-Density Memory</td><td>tech</td><td>F2</td><td class="num">6,828</td></tr>
+        <tr><td>Refined Deuterium</td><td>mineral</td><td>F3</td><td class="num">8,766</td></tr>
+        <tr><td>Photonic Circuit Board</td><td>tech</td><td>F3</td><td class="num">9,567</td></tr>
+        <tr><td>Soil Neutralizer Canister</td><td>mineral</td><td>F3</td><td class="num">10,349</td></tr>
+        <tr><td>Repair Nano Solution</td><td>tech</td><td>F3</td><td class="num">10,592</td></tr>
+        <tr><td>High-Purity Crystal</td><td>mineral</td><td>F2</td><td class="num">10,884</td></tr>
+        <tr><td>Ion Propellant</td><td>mineral</td><td>F3</td><td class="num">11,917</td></tr>
+      </tbody></table></div>
+
+
+      <section class="comments" id="comments">
+        <h2>Comments on this page</h2>
+        <div class="giscus-thread" data-category="General"></div>
+      </section>
+    </article>
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">ARCFIRE Game Wiki · unofficial guide · English edition (the game itself supports Korean and English)</footer>
+<script>window.WIKI_ASSET_PREFIX = "../";</script>
+<script src="search-index-en.js"></script>
+<script src="../assets/wiki.js"></script>
+<script src="../assets/comments.js"></script>
+</body>
+</html>

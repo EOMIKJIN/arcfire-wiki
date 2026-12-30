@@ -24,12 +24,13 @@
 <div class="sidebar-scrim"></div>
 
 <div class="shell">
-  <nav class="sidebar">
+    <nav class="sidebar">
     <div class="sidebar-group"><h5>시작</h5><a href="index.html" class="to-landing"><span class="dot"></span>게임 소개</a>
       <a href="wiki.html" data-page="index"><span class="dot"></span>홈</a></div>
     <div class="sidebar-group"><h5>세계</h5>
       <a href="world.html" data-page="world"><span class="dot"></span>세계관 · 아크코어</a>
       <a href="factions.html" data-page="factions"><span class="dot"></span>4대 세력</a>
+      <a href="diplomacy.html" data-page="diplomacy"><span class="dot"></span>외교 · 교역</a>
       <a href="galaxy.html" data-page="galaxy"><span class="dot"></span>은하 · 행성</a>
       <a href="story.html" data-page="story"><span class="dot"></span>스토리 · 미션</a>
     </div>
@@ -39,6 +40,7 @@
       <a href="weapons.html" data-page="weapons"><span class="dot"></span>무기체계</a>
       <a href="skills.html" data-page="skills"><span class="dot"></span>스킬</a>
       <a href="items.html" data-page="items"><span class="dot"></span>아이템 · 강화</a>
+      <a href="loot.html" data-page="loot"><span class="dot"></span>전투 드롭</a>
     </div>
     <div class="sidebar-group"><h5>체제</h5>
       <a href="economy.html" data-page="economy"><span class="dot"></span>경제 시스템</a>
@@ -48,6 +50,8 @@
       <a href="social.html" data-page="social"><span class="dot"></span>바 · 함장 · 플레이어</a>
       <a href="growth.html" data-page="growth"><span class="dot"></span>성장 곡선</a>
       <a href="ui.html" data-page="ui"><span class="dot"></span>게임 UI</a>
+      <a href="shop.html" data-page="shop"><span class="dot"></span>상점 · 시즌패스</a>
+      <a href="hell.html" data-page="hell"><span class="dot"></span>헬 모드</a>
     </div>
     <div class="sidebar-group"><h5>공략</h5>
       <a href="tactics.html" data-page="tactics"><span class="dot"></span>전략 · 전술</a>
@@ -86,7 +90,7 @@
       <div class="card-grid">
         <div class="card"><span class="card-eyebrow">무역소</span><h4>Trade Port</h4><p>거래 수수료↓·재고 상한↑·고급 무기 취급 비중↑. R·P 지표 밀어올림.</p></div>
         <div class="card"><span class="card-eyebrow">조선소</span><h4>Shipyard</h4><p>건조 가능 함급 해금·광물 강화 상한↑·건조 시간↓. T 지표.</p></div>
-        <div class="card"><span class="card-eyebrow">방위위성</span><h4>Defense Satellite</h4><p>위성 수·DPS·침공 요격률↑. D 지표(파괴 시 즉시 감소, 격퇴 시 증가).</p></div>
+        <div class="card"><span class="card-eyebrow">방위위성</span><h4>Defense Satellite</h4><p>위성 수·요격률·방어 영역↑. D 지표(파괴 시 즉시 감소, 격퇴 시 증가).</p></div>
         <div class="card"><span class="card-eyebrow">연구소</span><h4>Laboratory</h4><p>R&amp;D 해금 속도↑·환경 재생·첩보 탐지·대테러·드론 요격 보너스. T·E 지표.</p></div>
         <div class="card"><span class="card-eyebrow">바</span><h4>Bar</h4><p>현상금 게시판 슬롯↑·평판 보너스·용병 등급 해금. P 지표.</p></div>
         <div class="card"><span class="card-eyebrow">군사령부</span><h4>Military Command</h4><p>자체 유지비 군수 할인 · D·T 목표치 보정(대신 R·P·E 소폭 감소). 영토 방어 교리는 엔드 콘텐츠에서 적용 예정.</p></div>
@@ -94,74 +98,128 @@
       <p style="font-size:0.85rem;color:var(--text-faint);">일일 유지비 테이블에는 이 6개 외에 <code>population_dome</code>(거주돔)이라는 시설명이 등장하지만, 레벨 정책 테이블도 기획 문서도 없어 실제 효과는 확인할 수 없다 — 데이터에만 존재하는 시설로 표기해 둔다.</p>
 
       <h2>레벨별 실제 수치</h2>
-
+      <p>아래 레벨 표는 지금 시설 CSV를 따른다. 강화 시간은 시설 표의 옛 소요시간 칸이 아니다. 게임은 공통 강화 단계 시간에 시설 배율을 곱한 뒤, 결과를 30일로 자른다.</p>
       <h3>무역소</h3>
       <div class="table-wrap"><table>
-        <thead><tr><th>Lv</th><th>이름</th><th class="num">수수료</th><th class="num">재고 상한</th><th class="num">공급배율</th><th class="num">설치/강화 비용</th><th>소요시간</th></tr></thead>
-        <tbody>
-          <tr><td class="num">1</td><td>간이 교역소</td><td class="num">10%</td><td class="num">100</td><td class="num">1.0</td><td class="num">500cr</td><td>15~30분</td></tr>
-          <tr><td class="num">5</td><td>지역 교역 센터</td><td class="num">8%</td><td class="num">750</td><td class="num">1.15</td><td class="num">64,000cr</td><td>1일</td></tr>
-          <tr><td class="num">10</td><td>은하 무역 중심</td><td class="num">5%</td><td class="num">5,000</td><td class="num">1.4</td><td class="num">7,000,000cr</td><td>7일</td></tr>
-          <tr><td class="num">15</td><td>은하 무역 절대</td><td class="num">3%</td><td class="num">15,000</td><td class="num">1.65</td><td class="num">236,000,000cr</td><td>60일</td></tr>
-        </tbody>
-      </table></div>
-
+      <thead><tr><th>Lv</th><th>이름</th><th class="num">수수료</th><th class="num">재고</th><th class="num">공급배율</th><th class="num">비용</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td>간이 교역소</td><td class="num">10%</td><td class="num">100</td><td class="num">1</td><td class="num">500</td></tr>
+        <tr><td class="num">2</td><td>소형 무역소</td><td class="num">9.5%</td><td class="num">200</td><td class="num">1</td><td class="num">2,700</td></tr>
+        <tr><td class="num">3</td><td>무역소</td><td class="num">9%</td><td class="num">350</td><td class="num">1.05</td><td class="num">7,200</td></tr>
+        <tr><td class="num">4</td><td>확장 무역소</td><td class="num">8.5%</td><td class="num">500</td><td class="num">1.05</td><td class="num">28,800</td></tr>
+        <tr><td class="num">5</td><td>지역 교역 센터</td><td class="num">8%</td><td class="num">750</td><td class="num">1.15</td><td class="num">64,000</td></tr>
+        <tr><td class="num">6</td><td>광역 교역 센터</td><td class="num">7.5%</td><td class="num">1,000</td><td class="num">1.15</td><td class="num">220,000</td></tr>
+        <tr><td class="num">7</td><td>성계 무역 허브</td><td class="num">7%</td><td class="num">1,500</td><td class="num">1.25</td><td class="num">440,000</td></tr>
+        <tr><td class="num">8</td><td>광역 무역 허브</td><td class="num">6.5%</td><td class="num">2,000</td><td class="num">1.25</td><td class="num">1,350,000</td></tr>
+        <tr><td class="num">9</td><td>은하 교역소</td><td class="num">6%</td><td class="num">3,000</td><td class="num">1.4</td><td class="num">2,250,000</td></tr>
+        <tr><td class="num">10</td><td>은하 무역 중심</td><td class="num">5%</td><td class="num">5,000</td><td class="num">1.4</td><td class="num">7,000,000</td></tr>
+        <tr><td class="num">11</td><td>초월 교역 허브</td><td class="num">5%</td><td class="num">6,500</td><td class="num">1.45</td><td class="num">14,760,000</td></tr>
+        <tr><td class="num">12</td><td>성간 무역 관문</td><td class="num">5%</td><td class="num">8,000</td><td class="num">1.5</td><td class="num">29,480,000</td></tr>
+        <tr><td class="num">13</td><td>은하 교역 초월</td><td class="num">5%</td><td class="num">10,000</td><td class="num">1.55</td><td class="num">59,400,000</td></tr>
+        <tr><td class="num">14</td><td>아크파이어 교역</td><td class="num">5%</td><td class="num">12,500</td><td class="num">1.6</td><td class="num">118,800,000</td></tr>
+        <tr><td class="num">15</td><td>은하 무역 절대</td><td class="num">5%</td><td class="num">15,000</td><td class="num">1.65</td><td class="num">236,000,000</td></tr>
+      </tbody></table></div>
+      <p>레벨 10부터 수수료는 하한 5%에 머문다.</p>
       <h3>조선소</h3>
       <div class="table-wrap"><table>
-        <thead><tr><th>Lv</th><th>이름</th><th>해금 함급(누적)</th><th class="num">강화 상한</th><th class="num">건조속도</th><th class="num">비용</th><th>소요시간</th></tr></thead>
-        <tbody>
-          <tr><td class="num">1</td><td>간이 정비소</td><td>기본 프리깃</td><td class="num">3강</td><td class="num">±0%</td><td class="num">800cr</td><td>~18분</td></tr>
-          <tr><td class="num">5</td><td>중형 조선소</td><td>+순양함</td><td class="num">9강</td><td class="num">-20%</td><td class="num">112,000cr</td><td>1.5일</td></tr>
-          <tr><td class="num">10</td><td>은하 최대 조선소</td><td>+드레드노트·슈퍼캐피털·아펙스</td><td class="num">15강</td><td class="num">-50%</td><td class="num">16,800,000cr</td><td>7일</td></tr>
-          <tr><td class="num">15</td><td>은하 최종 조선소</td><td>(동일, 상한만 확장)</td><td class="num">20강</td><td class="num">-60%</td><td class="num">584,000,000cr</td><td>60일</td></tr>
-        </tbody>
-      </table></div>
-      <p>강화 상한은 조선소 레벨과 파일럿 전투레벨 중 <strong>더 낮은 쪽</strong>을 따른다(<a href="items.html">아이템 · 강화</a> 참고).</p>
-
-      <h3>바 (시설 레벨 — 종업원·콘텐츠는 <a href="social.html#bar">별도 문서</a>)</h3>
+      <thead><tr><th>Lv</th><th>이름</th><th>이 레벨에서 더해지는 함급 키</th><th class="num">강화 상한</th><th class="num">건조속도</th><th class="num">비용</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td>간이 정비소</td><td>frigate_default</td><td class="num">3</td><td class="num">0%</td><td class="num">800</td></tr>
+        <tr><td class="num">2</td><td>소형 조선소</td><td>frigate_heavy</td><td class="num">5</td><td class="num">-5%</td><td class="num">4,500</td></tr>
+        <tr><td class="num">3</td><td>조선소</td><td>destroyer</td><td class="num">6</td><td class="num">-10%</td><td class="num">12,600</td></tr>
+        <tr><td class="num">4</td><td>확장 조선소</td><td>destroyer_upgraded</td><td class="num">8</td><td class="num">-15%</td><td class="num">48,000</td></tr>
+        <tr><td class="num">5</td><td>중형 조선소</td><td>cruiser</td><td class="num">9</td><td class="num">-20%</td><td class="num">112,000</td></tr>
+        <tr><td class="num">6</td><td>대형 조선소</td><td>cruiser_upgraded</td><td class="num">10</td><td class="num">-25%</td><td class="num">385,000</td></tr>
+        <tr><td class="num">7</td><td>성계 조선소</td><td>battlecruiser</td><td class="num">12</td><td class="num">-30%</td><td class="num">770,000</td></tr>
+        <tr><td class="num">8</td><td>광역 조선소</td><td>battlecruiser_max</td><td class="num">13</td><td class="num">-35%</td><td class="num">2,520,000</td></tr>
+        <tr><td class="num">9</td><td>은하 조선소</td><td>dreadnought</td><td class="num">14</td><td class="num">-40%</td><td class="num">5,400,000</td></tr>
+        <tr><td class="num">10</td><td>은하 최대 조선소</td><td>apex_legend</td><td class="num">15</td><td class="num">-50%</td><td class="num">16,800,000</td></tr>
+        <tr><td class="num">11</td><td>초월 조선 거점</td><td>apex_legend</td><td class="num">16</td><td class="num">-52%</td><td class="num">35,640,000</td></tr>
+        <tr><td class="num">12</td><td>성간 함대 조선</td><td>apex_legend</td><td class="num">17</td><td class="num">-54%</td><td class="num">71,720,000</td></tr>
+        <tr><td class="num">13</td><td>은하 함대 기지</td><td>apex_legend</td><td class="num">18</td><td class="num">-56%</td><td class="num">145,260,000</td></tr>
+        <tr><td class="num">14</td><td>아크파이어 조선</td><td>apex_legend</td><td class="num">19</td><td class="num">-58%</td><td class="num">292,710,000</td></tr>
+        <tr><td class="num">15</td><td>은하 최종 조선소</td><td>apex_legend</td><td class="num">20</td><td class="num">-60%</td><td class="num">584,000,000</td></tr>
+      </tbody></table></div>
+      <p>강화 상한은 조선소 레벨과 파일럿 전투레벨 중 <strong>더 낮은 쪽</strong>을 따른다(<a href="items.html">아이템 · 강화</a>).</p>
+      <h3>바</h3>
       <div class="table-wrap"><table>
-        <thead><tr><th>Lv</th><th>이름</th><th class="num">현상금 슬롯</th><th class="num">평판 보너스</th><th>용병 등급</th><th class="num">비용</th><th>소요시간</th></tr></thead>
-        <tbody>
-          <tr><td class="num">1</td><td>임시 주점</td><td class="num">2</td><td class="num">±0%</td><td>일반</td><td class="num">800cr</td><td>~20분</td></tr>
-          <tr><td class="num">5</td><td>주요 바</td><td class="num">7</td><td class="num">+12%</td><td>정예</td><td class="num">80,000cr*</td><td>1.5일</td></tr>
-          <tr><td class="num">10</td><td>은하 전설의 주점</td><td class="num">25</td><td class="num">+35%</td><td>전설</td><td class="num">11,200,000cr</td><td>7일</td></tr>
-          <tr><td class="num">15</td><td>은하 최종 주점</td><td class="num">35</td><td class="num">+45%</td><td>전설</td><td class="num">386,000,000cr</td><td>60일</td></tr>
-        </tbody>
-      </table></div>
-      <p style="font-size:0.82rem;color:var(--text-faint);">* Lv5는 인구(P) 지표 30 이상도 함께 요구.</p>
+      <thead><tr><th>Lv</th><th>이름</th><th class="num">현상금 슬롯</th><th class="num">평판</th><th>용병</th><th class="num">비용</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td>임시 휴게소</td><td class="num">2</td><td class="num">0%</td><td>일반</td><td class="num">800</td></tr>
+        <tr><td class="num">2</td><td>소형 휴게소</td><td class="num">3</td><td class="num">2%</td><td>일반</td><td class="num">3,600</td></tr>
+        <tr><td class="num">3</td><td>휴게소</td><td class="num">4</td><td class="num">5%</td><td>skilled</td><td class="num">9,000</td></tr>
+        <tr><td class="num">4</td><td>확장 휴게소</td><td class="num">5</td><td class="num">8%</td><td>skilled</td><td class="num">32,000</td></tr>
+        <tr><td class="num">5</td><td>주요 휴게소</td><td class="num">7</td><td class="num">12%</td><td>정예</td><td class="num">80,000</td></tr>
+        <tr><td class="num">6</td><td>고급 휴게소</td><td class="num">9</td><td class="num">16%</td><td>정예</td><td class="num">275,000</td></tr>
+        <tr><td class="num">7</td><td>성계 휴게소</td><td class="num">12</td><td class="num">20%</td><td>special</td><td class="num">550,000</td></tr>
+        <tr><td class="num">8</td><td>광역 휴게소</td><td class="num">15</td><td class="num">25%</td><td>special</td><td class="num">1,800,000</td></tr>
+        <tr><td class="num">9</td><td>은하 휴게소</td><td class="num">20</td><td class="num">30%</td><td>전설</td><td class="num">3,600,000</td></tr>
+        <tr><td class="num">10</td><td>은하 전설의 휴게소</td><td class="num">25</td><td class="num">35%</td><td>전설</td><td class="num">11,200,000</td></tr>
+        <tr><td class="num">11</td><td>초월 용병 휴게소</td><td class="num">28</td><td class="num">38%</td><td>전설</td><td class="num">23,760,000</td></tr>
+        <tr><td class="num">12</td><td>성간 용병 허브</td><td class="num">30</td><td class="num">40%</td><td>전설</td><td class="num">47,740,000</td></tr>
+        <tr><td class="num">13</td><td>은하 전설 휴게소</td><td class="num">32</td><td class="num">42%</td><td>전설</td><td class="num">96,390,000</td></tr>
+        <tr><td class="num">14</td><td>아크파이어 휴게소</td><td class="num">34</td><td class="num">44%</td><td>전설</td><td class="num">193,710,000</td></tr>
+        <tr><td class="num">15</td><td>은하 최종 휴게소</td><td class="num">35</td><td class="num">45%</td><td>전설</td><td class="num">386,000,000</td></tr>
+      </tbody></table></div>
 
       <h3>연구소</h3>
       <div class="table-wrap"><table>
-        <thead><tr><th>Lv</th><th>이름</th><th class="num">R&amp;D 속도</th><th class="num">첩보탐지</th><th class="num">대테러</th><th class="num">드론요격</th><th class="num">비용</th><th>소요시간</th></tr></thead>
-        <tbody>
-          <tr><td class="num">1</td><td>간이 연구실</td><td class="num">-5%</td><td class="num">+2%</td><td class="num">+1%</td><td class="num">+1</td><td class="num">2,000cr</td><td>30분</td></tr>
-          <tr><td class="num">5</td><td>고급 연구소</td><td class="num">-20%</td><td class="num">+7%</td><td class="num">+5%</td><td class="num">+4</td><td class="num">160,000cr*</td><td>2일</td></tr>
-          <tr><td class="num">10</td><td>아크파이어 연구원</td><td class="num">-50%</td><td class="num">+16%</td><td class="num">+14%</td><td class="num">+10</td><td class="num">21,000,000cr</td><td>8일</td></tr>
-          <tr><td class="num">15</td><td>은하 최종 연구소</td><td class="num">-60%</td><td class="num">+22%</td><td class="num">+20%</td><td class="num">+15</td><td class="num">733,788,800cr</td><td>60일</td></tr>
-        </tbody>
-      </table></div>
-      <p style="font-size:0.82rem;color:var(--text-faint);">* Lv5는 기술(T) 지표 30 이상도 함께 요구. 이 연구소는 <a href="skills.html">허브 스킬 트리</a>와는 다른 시설이다 — 스킬 트리는 파일럿 영구 특성, 이 연구소는 R&amp;D 해금 타이머·방위 관련 보조 스탯만 다룬다.</p>
+      <thead><tr><th>Lv</th><th>이름</th><th class="num">R&amp;D</th><th class="num">첩보</th><th class="num">대테러</th><th class="num">드론요격</th><th class="num">비용</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td>간이 연구실</td><td class="num">−5%</td><td class="num">+2%</td><td class="num">+1%</td><td class="num">+1</td><td class="num">2,000</td></tr>
+        <tr><td class="num">2</td><td>소형 연구소</td><td class="num">−8%</td><td class="num">+3%</td><td class="num">+2%</td><td class="num">+1</td><td class="num">9,000</td></tr>
+        <tr><td class="num">3</td><td>연구소</td><td class="num">−12%</td><td class="num">+4%</td><td class="num">+3%</td><td class="num">+2</td><td class="num">21,600</td></tr>
+        <tr><td class="num">4</td><td>확장 연구소</td><td class="num">−16%</td><td class="num">+5%</td><td class="num">+4%</td><td class="num">+3</td><td class="num">80,000</td></tr>
+        <tr><td class="num">5</td><td>고급 연구소</td><td class="num">−20%</td><td class="num">+7%</td><td class="num">+5%</td><td class="num">+4</td><td class="num">160,000</td></tr>
+        <tr><td class="num">6</td><td>정예 연구소</td><td class="num">−25%</td><td class="num">+8%</td><td class="num">+6%</td><td class="num">+5</td><td class="num">550,000</td></tr>
+        <tr><td class="num">7</td><td>성계 연구소</td><td class="num">−30%</td><td class="num">+10%</td><td class="num">+8%</td><td class="num">+6</td><td class="num">1,100,000</td></tr>
+        <tr><td class="num">8</td><td>광역 연구소</td><td class="num">−36%</td><td class="num">+12%</td><td class="num">+10%</td><td class="num">+7</td><td class="num">3,600,000</td></tr>
+        <tr><td class="num">9</td><td>은하 연구소</td><td class="num">−43%</td><td class="num">+14%</td><td class="num">+12%</td><td class="num">+9</td><td class="num">6,750,000</td></tr>
+        <tr><td class="num">10</td><td>아크파이어 연구원</td><td class="num">−50%</td><td class="num">+16%</td><td class="num">+14%</td><td class="num">+10</td><td class="num">21,000,000</td></tr>
+        <tr><td class="num">11</td><td>초월 연구 허브</td><td class="num">−52%</td><td class="num">+17%</td><td class="num">+15%</td><td class="num">+11</td><td class="num">44,550,000</td></tr>
+        <tr><td class="num">12</td><td>성간 연구 기지</td><td class="num">−54%</td><td class="num">+18%</td><td class="num">+16%</td><td class="num">+12</td><td class="num">89,842,500</td></tr>
+        <tr><td class="num">13</td><td>은하 연구 초월</td><td class="num">−56%</td><td class="num">+19%</td><td class="num">+17%</td><td class="num">+13</td><td class="num">181,931,130</td></tr>
+        <tr><td class="num">14</td><td>아크파이어 연구원+</td><td class="num">−58%</td><td class="num">+21%</td><td class="num">+18%</td><td class="num">+14</td><td class="num">366,894,330</td></tr>
+        <tr><td class="num">15</td><td>은하 최종 연구소</td><td class="num">−60%</td><td class="num">+22%</td><td class="num">+20%</td><td class="num">+15</td><td class="num">733,788,800</td></tr>
+      </tbody></table></div>
 
       <h3>방위위성</h3>
-      <p>Lv1: 위성 1기·DPS 200·요격률 5% → Lv10: 위성 5기·DPS 150,000·요격률 95%. 위성이 파괴되면 D 지표가 즉시 깎이고, 침공을 격퇴하면 D 지표가 오른다 — 무역소·조선소·연구소·바와 달리 <strong>양방향으로 지표가 움직이는</strong> 시설이다.</p>
+      <p>Lv1: 위성 1기 · 요격 55% · 영역 120. Lv10에서 두 번째 위성 · 요격 92% · 영역 200. Lv15: 요격 98% · 영역 320. 지금 위성 표에는 DPS 열이 없다. 위성이 파괴되면 D 지표가 즉시 깎이고, 침공을 격퇴하면 D 지표가 오른다.</p>
+      <div class="table-wrap"><table>
+      <thead><tr><th>Lv</th><th class="num">위성</th><th class="num">체력</th><th class="num">요격</th><th class="num">영역</th><th class="num">미사일</th><th class="num">비용</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td class="num">1</td><td class="num">100</td><td class="num">55%</td><td class="num">120</td><td class="num">1</td><td class="num">1,000</td></tr>
+        <tr><td class="num">2</td><td class="num">1</td><td class="num">130</td><td class="num">60%</td><td class="num">128</td><td class="num">1</td><td class="num">5,400</td></tr>
+        <tr><td class="num">3</td><td class="num">1</td><td class="num">169</td><td class="num">65%</td><td class="num">136</td><td class="num">2</td><td class="num">14,400</td></tr>
+        <tr><td class="num">4</td><td class="num">1</td><td class="num">220</td><td class="num">70%</td><td class="num">144</td><td class="num">2</td><td class="num">64,000</td></tr>
+        <tr><td class="num">5</td><td class="num">1</td><td class="num">286</td><td class="num">75%</td><td class="num">152</td><td class="num">3</td><td class="num">160,000</td></tr>
+        <tr><td class="num">6</td><td class="num">1</td><td class="num">372</td><td class="num">79%</td><td class="num">160</td><td class="num">3</td><td class="num">550,000</td></tr>
+        <tr><td class="num">7</td><td class="num">1</td><td class="num">484</td><td class="num">83%</td><td class="num">168</td><td class="num">4</td><td class="num">1,100,000</td></tr>
+        <tr><td class="num">8</td><td class="num">1</td><td class="num">629</td><td class="num">87%</td><td class="num">176</td><td class="num">4</td><td class="num">3,600,000</td></tr>
+        <tr><td class="num">9</td><td class="num">1</td><td class="num">818</td><td class="num">90%</td><td class="num">184</td><td class="num">5</td><td class="num">7,200,000</td></tr>
+        <tr><td class="num">10</td><td class="num">2</td><td class="num">1,064</td><td class="num">92%</td><td class="num">200</td><td class="num">5</td><td class="num">21,000,000</td></tr>
+        <tr><td class="num">11</td><td class="num">2</td><td class="num">1,383</td><td class="num">93%</td><td class="num">224</td><td class="num">5</td><td class="num">45,000,000</td></tr>
+        <tr><td class="num">12</td><td class="num">2</td><td class="num">1,798</td><td class="num">94%</td><td class="num">248</td><td class="num">5</td><td class="num">88,000,000</td></tr>
+        <tr><td class="num">13</td><td class="num">2</td><td class="num">2,337</td><td class="num">95%</td><td class="num">272</td><td class="num">6</td><td class="num">175,500,000</td></tr>
+        <tr><td class="num">14</td><td class="num">2</td><td class="num">3,038</td><td class="num">97%</td><td class="num">296</td><td class="num">6</td><td class="num">330,000,000</td></tr>
+        <tr><td class="num">15</td><td class="num">2</td><td class="num">3,950</td><td class="num">98%</td><td class="num">320</td><td class="num">6</td><td class="num">640,000,000</td></tr>
+      </tbody></table></div>
 
       <h3>군사령부</h3>
-      <p>방위위성과 따로 도는 「영토 교리」 시설이다. 위성 수·요격률은 바꾸지 않는다. 지금 실제로 적용되는 효과는 아래 두 가지다.</p>
-      <ul>
-        <li><strong>군수 할인</strong> <span class="pill accent">가동</span> — 군사령부 자신의 일일 유지비를 레벨에 따라 최대 12% 깎는다(전역 유지비 할인과 합산 상한 22%, 방위위성 유지비에는 미적용)</li>
-        <li><strong>지표 보정</strong> <span class="pill accent">가동</span> — 일일 배치에서 지표가 수렴하는 목표치를 Lv15 기준 D +2 · T +1.5, 대신 R −1 · P −1 · E −1.2만큼 옮긴다(행성 원래 기준치와 8 중 큰 값 아래로는 내려가지 않음). 다른 시설의 「스탯 넛지」와는 별도 축이다</li>
-        <li><strong>영토 방어 교리</strong> <span class="pill warm">엔드 콘텐츠에서 적용 예정</span> — 자동 영토 전투의 방어측 보정(Lv1 +0.4% → Lv15 +6%)으로 설계·계산식까지 있지만, 엔드 콘텐츠 착수 때 연결하기로 해 지금 게임에서는 적용되지 않는다</li>
-      </ul>
+      <p>방위위성과 따로 도는 시설이다. 지금 적용되는 효과는 자기 유지비 군수 할인과 일일 지표 보정이다. 영토 방어 교리는 엔드 콘텐츠에서 적용 예정으로 남아 있다.</p>
       <div class="table-wrap"><table>
-        <thead><tr><th>Lv</th><th>이름</th><th class="num">설치/강화 비용</th><th>소요시간</th></tr></thead>
-        <tbody>
-          <tr><td class="num">1</td><td>궤도 전초 사령</td><td class="num">2,200cr</td><td>즉시 설치</td></tr>
-          <tr><td class="num">5</td><td>요새 사령부</td><td class="num">176,000cr*</td><td>2일</td></tr>
-          <tr><td class="num">10</td><td>은하 사령부</td><td class="num">23,100,000cr</td><td>8일</td></tr>
-          <tr><td class="num">15</td><td>은하 최종 사령</td><td class="num">807,167,680cr</td><td>—</td></tr>
-        </tbody>
-      </table></div>
-      <p style="font-size:0.82rem;color:var(--text-faint);">* Lv5는 파일럿 Lv20 + 방어(D) 지표 30 이상도 함께 요구. Lv11~15는 표에 소요시간이 비어 있다. 정본: <code>facility_military_command_level_policy.csv</code> · <code>planet_military_command_policy.csv</code></p>
+      <thead><tr><th>Lv</th><th>이름</th><th class="num">비용</th><th class="num">파일럿 Lv</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td>궤도 전초 사령</td><td class="num">2,200</td><td class="num">0</td></tr>
+        <tr><td class="num">2</td><td>소형 사령부</td><td class="num">9,900</td><td class="num">0</td></tr>
+        <tr><td class="num">3</td><td>군사령부</td><td class="num">23,760</td><td class="num">0</td></tr>
+        <tr><td class="num">4</td><td>확장 사령부</td><td class="num">88,000</td><td class="num">0</td></tr>
+        <tr><td class="num">5</td><td>요새 사령부</td><td class="num">176,000</td><td class="num">20</td></tr>
+        <tr><td class="num">6</td><td>정예 사령부</td><td class="num">605,000</td><td class="num">0</td></tr>
+        <tr><td class="num">7</td><td>성계 사령부</td><td class="num">1,210,000</td><td class="num">0</td></tr>
+        <tr><td class="num">8</td><td>광역 사령부</td><td class="num">3,960,000</td><td class="num">40</td></tr>
+        <tr><td class="num">9</td><td>전략 사령부</td><td class="num">7,425,000</td><td class="num">0</td></tr>
+        <tr><td class="num">10</td><td>은하 사령부</td><td class="num">23,100,000</td><td class="num">0</td></tr>
+        <tr><td class="num">11</td><td>초월 사령부</td><td class="num">49,005,000</td><td class="num">0</td></tr>
+        <tr><td class="num">12</td><td>성간 요새 사령</td><td class="num">98,826,750</td><td class="num">0</td></tr>
+        <tr><td class="num">13</td><td>은하 사령 초월</td><td class="num">200,124,243</td><td class="num">0</td></tr>
+        <tr><td class="num">14</td><td>아크파이어 사령</td><td class="num">403,583,763</td><td class="num">0</td></tr>
+        <tr><td class="num">15</td><td>은하 최종 사령</td><td class="num">807,167,680</td><td class="num">0</td></tr>
+      </tbody></table></div>
 
       <h2>매일 일어나는 일 — 스탯 넛지</h2>
       <p>시설 레벨은 실시간으로 아무것도 하지 않는다. <strong>매일 12:00 KST 배치</strong>에서만 레벨×계수만큼 지표를 밀어올린다(100 상한, 미점유 중엔 중단).</p>
@@ -177,7 +235,24 @@
       </table></div>
 
       <h2>강화 소요시간과 즉시완료</h2>
-      <p>레벨이 오를수록 소요시간이 기하급수로 늘어난다 — Lv1→2 45분, Lv4→5 1일, Lv9→10 30일, Lv14→15 60일. 시설마다 배속이 다르다(무역소·바는 살짝 빠름, 연구소는 10% 느림).</p>
+      <p>아래 시간은 지금 공식이다. 공통 단계 × 시설 배율, 그다음 30일 상한. Lv14→15는 단계 표에 60일로 남아 있으나 실효 상한은 30일이다. 무역소 ×0.95, 조선소 ×1.00, 방위위성 ×1.05, 연구소 ×1.10, 바 ×0.98, 사령부 ×1.05.</p>
+      <div class="table-wrap"><table>
+      <thead><tr><th>강화</th><th>기준(상한 적용)</th><th>무역소</th><th>조선소</th><th>방위위성</th><th>연구소</th><th>바</th><th>사령부</th></tr></thead><tbody>
+        <tr><td>Lv1→2</td><td>45분</td><td>43분</td><td>45분</td><td>47분</td><td>50분</td><td>44분</td><td>47분</td></tr>
+        <tr><td>Lv2→3</td><td>2시간</td><td>1.9시간</td><td>2시간</td><td>2.1시간</td><td>2.2시간</td><td>2.0시간</td><td>2.1시간</td></tr>
+        <tr><td>Lv3→4</td><td>6시간</td><td>5.7시간</td><td>6시간</td><td>6.3시간</td><td>6.6시간</td><td>5.9시간</td><td>6.3시간</td></tr>
+        <tr><td>Lv4→5</td><td>1일</td><td>22.8시간</td><td>1일</td><td>1.1일</td><td>1.1일</td><td>23.5시간</td><td>1.1일</td></tr>
+        <tr><td>Lv5→6</td><td>2일</td><td>1.9일</td><td>2일</td><td>2.1일</td><td>2.2일</td><td>2.0일</td><td>2.1일</td></tr>
+        <tr><td>Lv6→7</td><td>4일</td><td>3.8일</td><td>4일</td><td>4.2일</td><td>4.4일</td><td>3.9일</td><td>4.2일</td></tr>
+        <tr><td>Lv7→8</td><td>7일</td><td>6.7일</td><td>7일</td><td>7.3일</td><td>7.7일</td><td>6.9일</td><td>7.3일</td></tr>
+        <tr><td>Lv8→9</td><td>14일</td><td>13.3일</td><td>14일</td><td>14.7일</td><td>15.4일</td><td>13.7일</td><td>14.7일</td></tr>
+        <tr><td>Lv9→10</td><td>30일</td><td>28.5일</td><td>30일</td><td>30일</td><td>30일</td><td>29.4일</td><td>30일</td></tr>
+        <tr><td>Lv10→11</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td></tr>
+        <tr><td>Lv11→12</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td></tr>
+        <tr><td>Lv12→13</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td></tr>
+        <tr><td>Lv13→14</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td></tr>
+        <tr><td>Lv14→15</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td><td>30일</td></tr>
+      </tbody></table></div>
       <p>
         기다리지 않고 <strong>크레딧으로 즉시완료</strong>할 수 있다 — 강화 비용의 약 <strong>40%</strong>(최초 설치는 설치비의 50%)가
         추가로 든다. 전체적으로 처음부터 끝까지 즉시완료로만 밀면 기본 비용의 <strong>3~5배</strong>가 든다.

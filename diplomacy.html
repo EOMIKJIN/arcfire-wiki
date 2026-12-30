@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>외교 · 교역 — 아크파이어 위키</title>
+<meta name="description" content="사절, 친밀도, 외교 교역 거래창, 출발 교역품 100종, 외교물품" />
+<link rel="alternate" hreflang="ko" href="https://eomikjin.github.io/arcfire-wiki/diplomacy.html" />
+<link rel="alternate" hreflang="en" href="https://eomikjin.github.io/arcfire-wiki/en/diplomacy.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="diplomacy">
+
+<header class="site-header">
+  <button class="nav-toggle" type="button" aria-label="메뉴 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="brand" href="wiki.html"><span class="mark">✦</span> 아크파이어 <span class="sub">Game Wiki</span></a>
+  <div class="site-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="text" placeholder="함선, 무기, 세력, 스킬 검색…" autocomplete="off" />
+    <div class="search-hits"></div>
+  </div>
+  <button class="theme-toggle" type="button" aria-label="테마 전환"></button>
+</header>
+<div class="sidebar-scrim"></div>
+
+<div class="shell">
+    <nav class="sidebar">
+    <div class="sidebar-group"><h5>시작</h5><a href="index.html" class="to-landing"><span class="dot"></span>게임 소개</a>
+      <a href="wiki.html" data-page="index"><span class="dot"></span>홈</a></div>
+    <div class="sidebar-group"><h5>세계</h5>
+      <a href="world.html" data-page="world"><span class="dot"></span>세계관 · 아크코어</a>
+      <a href="factions.html" data-page="factions"><span class="dot"></span>4대 세력</a>
+      <a href="diplomacy.html" data-page="diplomacy" class="active"><span class="dot"></span>외교 · 교역</a>
+      <a href="galaxy.html" data-page="galaxy"><span class="dot"></span>은하 · 행성</a>
+      <a href="story.html" data-page="story"><span class="dot"></span>스토리 · 미션</a>
+    </div>
+    <div class="sidebar-group"><h5>전력</h5>
+      <a href="ships.html" data-page="ships"><span class="dot"></span>함선</a>
+      <a href="enemies.html" data-page="enemies"><span class="dot"></span>적함</a>
+      <a href="weapons.html" data-page="weapons"><span class="dot"></span>무기체계</a>
+      <a href="skills.html" data-page="skills"><span class="dot"></span>스킬</a>
+      <a href="items.html" data-page="items"><span class="dot"></span>아이템 · 강화</a>
+      <a href="loot.html" data-page="loot"><span class="dot"></span>전투 드롭</a>
+    </div>
+    <div class="sidebar-group"><h5>체제</h5>
+      <a href="economy.html" data-page="economy"><span class="dot"></span>경제 시스템</a>
+      <a href="planetdev.html" data-page="planetdev"><span class="dot"></span>행성개발</a>
+      <a href="combat.html" data-page="combat"><span class="dot"></span>전투 · 분쟁</a>
+      <a href="arccore.html" data-page="arccore"><span class="dot"></span>아크코어 AI</a>
+      <a href="social.html" data-page="social"><span class="dot"></span>바 · 함장 · 플레이어</a>
+      <a href="growth.html" data-page="growth"><span class="dot"></span>성장 곡선</a>
+      <a href="ui.html" data-page="ui"><span class="dot"></span>게임 UI</a>
+      <a href="shop.html" data-page="shop"><span class="dot"></span>상점 · 시즌패스</a>
+      <a href="hell.html" data-page="hell"><span class="dot"></span>헬 모드</a>
+    </div>
+    <div class="sidebar-group"><h5>공략</h5>
+      <a href="tactics.html" data-page="tactics"><span class="dot"></span>전략 · 전술</a>
+    </div>
+    <div class="sidebar-group"><h5>개발 · 레벨 설계</h5>
+      <a href="zone-cells.html" data-page="zone-cells"><span class="dot"></span>레벨 세포구조도</a>
+    </div>
+    <div class="sidebar-group"><h5>개발 · AI</h5>
+      <a href="twin-fsm.html" data-page="twin-fsm"><span class="dot"></span>AI 트윈 FSM</a>
+    </div>
+    <div class="sidebar-group"><h5>커뮤니티</h5>
+      <a href="community.html" data-page="community"><span class="dot"></span>커뮤니티 게시판</a>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="content-wrap">
+    <article class="content">
+      <div class="eyebrow">세계 · 외교</div>
+      <h1 class="page-title">외교 · 교역</h1>
+      <p class="page-lede">크림슨·머큐리움·아우렐리움 사절과 나누는 거래와 안건. 거래창의 교환비, 나라별 출발 교역품, 외교물품 가치를 현재 표 기준으로 적는다.</p>
+
+      <div class="callout note">
+        <strong>거래는 한 가지가 아니다</strong>
+        외교에서 오가는 길은 다섯이다. 외교 교역 거래창, 대규모 물자, 교환 안건, 자원 요구, 전쟁 중 무역소 차단. 다른 이용자와 실시간으로 거래하는 창이 아니라, 그 성계에 머무는 사절과의 로컬 거래다.
+      </div>
+
+      <h2 id="who">상대와 친밀도</h2>
+      <p>사절은 <strong>크림슨 레기온</strong>·<strong>머큐리움 연합</strong>·<strong>아우렐리움 길드</strong>에서 온다. 플레이어의 독립국이 이들과 대화한다. 스텔리움 자신은 이 거래창의 상대가 아니다. 둘째 나라의 첫 접촉은, 이미 만난 나라 하나의 친밀도가 2 이상이어야 열린다.</p>
+      <p>친밀도는 0~4다. 0은 인사만. 1에서 소개와 외교 교역. 2에서 대규모 물자·자금·물자·자원 요구. 3에서 지원·문화·기술. 4에서 역지원. 머큐리움·아우렐리움은 친밀도 3에서 합의 편입 안건이 있다. 크림슨 표에는 그 행이 없다.</p>
+
+      <h2 id="trade-window">1. 외교 교역 거래창</h2>
+      <p>친밀도 1부터 열린다. 사절선이 그 성계에 머무는 동안, 오늘 안건이 교역이면 대화 뒤에 요청하고, 다른 안건이었으면 사절선 정보 메뉴에서 청할 수 있다. 나라당 우주력 하루 1회다. 그 나라와 전쟁 중이면 요청이 거절되고, 그날 기회는 쓰지 않는다.</p>
+      <p>친밀도 1일 때 사절이 교역 안건을 들고 올 확률은 35%이고, 나머지는 상호 소개다. 소개만 온 날에도 정보 메뉴에서 교역을 청할 수 있다.</p>
+      <h3>크림슨만 수락을 따로 본다</h3>
+      <p>머큐리움·아우렐리움은 요청하면 거래창이 열린다. 크림슨은 아래 확률로 받는다.</p>
+      <p><code>p = 10 + 친밀도×15 + 개입점수×0.3 + 스텔리움–크림슨 관계 보너스</code></p>
+      <p>관계 보너스: 전쟁 −20 · 적대 −10 · 긴장 0 · 중립 +10 · 교역 +20 · 동맹 +30. 결과는 0~100으로 자른다. 같은 우주력 날·같은 행성이면 결과가 같다. 거절해도 그날 그 나라 교역 요청은 쓴 것으로 남는다.</p>
+      <h3>거래창에 올라가는 것</h3>
+      <ul>
+        <li><strong>내가 주는 쪽:</strong> 부류가 맞는 교역품, 크레딧, 외교물품은 한 거래에 1개. 보이는 화물 줄은 친밀도 0~1은 6, 2는 7, 3~4는 8.</li>
+        <li><strong>사절이 내놓는 쪽:</strong> 그 나라 출발 노선 교역품만. 외교물품 사본은 없다. 줄 수는 친밀도 0~4에 3·3·4·5·6. 한 줄 최대 수량은 20·20·25·30·40. 친밀도 3부터 마지막 줄은 그 나라 최고가 품목으로 고정. 사절은 크레딧을 내주지 않는다.</li>
+      </ul>
+      <h3>교환 비율</h3>
+      <p>받는 가치는 주는 가치 × 비율을 넘을 수 없다. 더 주고 덜 받는 것은 된다. 남는 한도는 버려진다.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>친밀도</th><th class="num">비율</th><th>뜻</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="num">0.875</td><td>100을 주면 최대 87</td></tr>
+          <tr><td>2</td><td class="num">0.95</td><td>100을 주면 최대 95</td></tr>
+          <tr><td>3</td><td class="num">1.00</td><td>같은 가치. 12-25에 1.025에서 내림</td></tr>
+          <tr><td>4</td><td class="num">1.00</td><td>같은 가치. 12-25에 1.1에서 내림</td></tr>
+        </tbody>
+      </table></div>
+      <p>거래창만으로는 시세 차익이 생기지 않는다. 차익이 난다면 받은 교역품을 무역소에서 되팔 때의 매입·매도 차이뿐이다. 거래창 단가는 기준가이고, 무역소 매도가는 그와 다를 수 있다.</p>
+      <p>외교물품을 넘기면 화물에서 빠지고, 들고 있어야 켜지는 효과가 꺼진다. 이정표 재지급은 없다. 그 나라 물품을 그 나라에 돌려주거나, 크림슨 물품을 남·북에 넘기면 분쟁 개입 점수가 움직인다. 교역품·크레딧만 오가면 그 점수는 움직이지 않는다.</p>
+
+      <h2 id="bulk">2. 대규모 물자</h2>
+      <p>친밀도 2부터. 수량 상한 40. 단가 120크레딧은 잠정이며, 대금은 다음 정오에 들어온다. 그 나라 통상 협정서를 들고 있고 친밀도가 2 이상이면 상한이 1.5배, 곧 60이 된다. 화면은 넘길 수량을 고르게 한다. 지금 정산은 수량을 기록하고 정오에 크레딧을 지급한다.</p>
+
+      <h2 id="exchange">3. 교환 안건</h2>
+      <p>수락은 그 순간, 숫자는 다음 정오 1회. 나라당 대기 안건은 마지막 하나만 남는다.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>안건</th><th>친밀도</th><th>정오에 일어나는 일</th></tr></thead>
+        <tbody>
+          <tr><td>자금</td><td>2</td><td>크레딧 +3,000 (잠정)</td></tr>
+          <tr><td>물자</td><td>2</td><td>그 성계 자원 R +1</td></tr>
+          <tr><td>문화</td><td>3</td><td>기술 T +1</td></tr>
+          <tr><td>기술</td><td>3</td><td>기술 T +1</td></tr>
+        </tbody>
+      </table></div>
+      <p>정오 가산은 체류 시민 상한 안에서만 들어간다. 물자 안건은 지금 정오 R +1로 정산되고, 화물을 맞바꾸는 거래는 외교 교역 거래창 쪽으로 옮겨져 있다.</p>
+
+      <h2 id="demand">4. 자원 요구</h2>
+      <p>친밀도 2 이상, 실무 안건의 절반. 거절한 뒤에는 3일 동안 요구가 다시 나오지 않는다. 사절이 화물이나 크레딧을 청한다. 품목 요구 수량은 8이다. 가진 만큼 내고, 모자란 수량은 기준가로 대금을 낸다. 크림슨 외교물품 요구는 수량 1이며 대금으로 대신할 수 없다. 수락하면 그 자리에서 화물·크레딧이 빠진다. 정오 보상은 없다. 조건 수락은 친밀도 3부터다. 요구를 받아들여도 친밀도는 오르지 않는다.</p>
+
+      <h2 id="war">5. 전쟁과 일반 무역</h2>
+      <p>적대 지표 80에서 전쟁, 40 이하에서 휴전. 그 나라와 전쟁 중이면 그 나라와의 외교 교역이 막힌다. 이와 별도로, 행성 점유 클랜이 머큐리움 또는 아우렐리움 시드 클랜이고 그 나라와 전쟁 중이면 무역소 매매가 막힌다. 스텔리움이 이미 가진 행성은 이 판정에 걸리지 않는다. 크림슨 점유 행성은 이 무역소 차단 대응에 없다. 크림슨과의 전쟁은 크림슨 외교 교역은 막는다.</p>
+
+      <h2 id="gifts">외교물품과 거래 가치</h2>
+      <p>외교물품은 12종, 나라마다 4종이다. 기준가가 0이라 무역소에서는 팔 수 없다. 외교 거래창에서만 아래 잠정 가치로 넘길 수 있다. 효과는 그 물품을 들고 있을 때 켜진다. 목록은 <a href="items.html#diplomacy">아이템</a>에도 있다.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>물품</th><th class="num">거래창 가치</th><th>들고 있을 때</th></tr></thead>
+        <tbody>
+        <tr><td>진홍 봉인 신임장</td><td class="num">3,000</td><td>들고 있으면 내가 머무는 성계에 이 나라 사절이 더 자주 찾아온다.</td></tr>
+        <tr><td>전시 통상 협정서</td><td class="num">6,000</td><td>들고 있으면 이 나라와의 대규모 물자 교역 상한이 1.5배가 된다.</td></tr>
+        <tr><td>진홍 전승 기념비</td><td class="num">9,000</td><td>받은 성계 궤도에 기념비가 머문다. 정오마다 그 성계 코어 +1, 친밀도 하락을 한 번 막는다.</td></tr>
+        <tr><td>레기온 해군 휘장</td><td class="num">12,000</td><td>들고 있으면 이 나라를 위해 싸운 역지원 웨이브 보상이 커진다.</td></tr>
+        <tr><td>머큐리움 대사관 신임장</td><td class="num">3,000</td><td>들고 있으면 내가 머무는 성계에 이 나라 사절이 더 자주 찾아온다.</td></tr>
+        <tr><td>남부 통상 협정서</td><td class="num">6,000</td><td>들고 있으면 이 나라와의 대규모 물자 교역 상한이 1.5배가 된다.</td></tr>
+        <tr><td>수은 항로 기념비</td><td class="num">9,000</td><td>받은 성계 궤도에 기념비가 머문다. 정오마다 그 성계 코어 +1, 친밀도 하락을 한 번 막는다.</td></tr>
+        <tr><td>연합 상선대 휘장</td><td class="num">12,000</td><td>들고 있으면 이 나라를 위해 싸운 역지원 웨이브 보상이 커진다.</td></tr>
+        <tr><td>아우렐리움 학술 신임장</td><td class="num">3,000</td><td>들고 있으면 내가 머무는 성계에 이 나라 사절이 더 자주 찾아온다.</td></tr>
+        <tr><td>북부 통상 협정서</td><td class="num">6,000</td><td>들고 있으면 이 나라와의 대규모 물자 교역 상한이 1.5배가 된다.</td></tr>
+        <tr><td>금빛 지식 첨탑</td><td class="num">9,000</td><td>받은 성계 궤도에 기념비가 머문다. 정오마다 그 성계 코어 +1, 친밀도 하락을 한 번 막는다.</td></tr>
+        <tr><td>길드 수호 휘장</td><td class="num">12,000</td><td>들고 있으면 이 나라를 위해 싸운 역지원 웨이브 보상이 커진다.</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li>신임장(친밀도 1): 그 나라 사절이 더 자주 찾아온다. 교환비는 바꾸지 않는다.</li>
+        <li>통상 협정서(친밀도 2): 대규모 물자 상한 ×1.5. 교환비는 바꾸지 않는다.</li>
+        <li>기념비(친밀도 3): 받은 성계의 정오 코어 +1, 친밀도 하락을 한 번 막는다.</li>
+        <li>휘장(친밀도 4): 그 나라를 위해 싸운 역지원 웨이브 보상이 커진다.</li>
+      </ul>
+
+      <h2 id="goods">출발 교역품 100종</h2>
+      <p>사절이 내놓는 목록은 그 나라 출발 노선 교역품에서만 고른다. 크림슨 52 · 스텔리움 출발 30 · 아우렐리움 12 · 머큐리움 6. 머큐리움은 출발 교역품이 6종뿐이라, 친밀도 4의 6줄이면 그날 목록이 그 6종 전부일 수 있다. 아래 가격은 거래창이 쓰는 기준가다.</p>
+      <h3 id="goods-f3">크림슨 출발 · 52종</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>품목</th><th>분류</th><th>도착</th><th class="num">기준가</th></tr></thead><tbody>
+        <tr><td>담수 농축액</td><td>food</td><td>F4</td><td class="num">102</td></tr>
+        <tr><td>합성 단백질 블록</td><td>food</td><td>F4</td><td class="num">138</td></tr>
+        <tr><td>바이오 비료</td><td>food</td><td>F4</td><td class="num">172</td></tr>
+        <tr><td>수경재배 비타민</td><td>food</td><td>F4</td><td class="num">244</td></tr>
+        <tr><td>배양 액상 육류</td><td>food</td><td>F4</td><td class="num">286</td></tr>
+        <tr><td>폐기물 압축 덩어리</td><td>mineral</td><td>F4</td><td class="num">360</td></tr>
+        <tr><td>나노 용접봉</td><td>mineral</td><td>F1</td><td class="num">424</td></tr>
+        <tr><td>정제 탄소 판넬</td><td>mineral</td><td>F1</td><td class="num">920</td></tr>
+        <tr><td>부식 방지 도료</td><td>mineral</td><td>F1</td><td class="num">1,080</td></tr>
+        <tr><td>플라즈마 탄환</td><td>weapon</td><td>F1</td><td class="num">1,867</td></tr>
+        <tr><td>중력 제어 차</td><td>luxury</td><td>F4</td><td class="num">2,867</td></tr>
+        <tr><td>고압 증기 밸브</td><td>mineral</td><td>F1</td><td class="num">3,665</td></tr>
+        <tr><td>반도체 정류기</td><td>tech</td><td>F1</td><td class="num">5,052</td></tr>
+        <tr><td>가상 경험 메모리</td><td>luxury</td><td>F4</td><td class="num">5,513</td></tr>
+        <tr><td>뇌파 자극 향수</td><td>luxury</td><td>F4</td><td class="num">6,229</td></tr>
+        <tr><td>인공 지능 펫</td><td>luxury</td><td>F4</td><td class="num">8,175</td></tr>
+        <tr><td>다이아몬드 코팅</td><td>mineral</td><td>F1</td><td class="num">8,484</td></tr>
+        <tr><td>심해 진주 가루</td><td>luxury</td><td>F4</td><td class="num">8,786</td></tr>
+        <tr><td>고체 산화물 전지</td><td>tech</td><td>F1</td><td class="num">9,584</td></tr>
+        <tr><td>홀로그램 조각</td><td>luxury</td><td>F4</td><td class="num">10,582</td></tr>
+        <tr><td>외계 식물 표본</td><td>luxury</td><td>F4</td><td class="num">11,572</td></tr>
+        <tr><td>초전도 현악기</td><td>luxury</td><td>F4</td><td class="num">12,209</td></tr>
+        <tr><td>액체 금속 공예</td><td>luxury</td><td>F4</td><td class="num">13,975</td></tr>
+        <tr><td>위성 통신 라우터</td><td>tech</td><td>F4</td><td class="num">14,492</td></tr>
+        <tr><td>레이저 렌즈</td><td>tech</td><td>F1</td><td class="num">15,186</td></tr>
+        <tr><td>초고압 축전기</td><td>tech</td><td>F4</td><td class="num">16,059</td></tr>
+        <tr><td>고대 화석 레플</td><td>luxury</td><td>F4</td><td class="num">18,665</td></tr>
+        <tr><td>뉴럴 제어 모듈</td><td>tech</td><td>F4</td><td class="num">19,296</td></tr>
+        <tr><td>광학 센서 어레이</td><td>tech</td><td>F4</td><td class="num">20,842</td></tr>
+        <tr><td>자동 항법 칩셋</td><td>tech</td><td>F4</td><td class="num">22,892</td></tr>
+        <tr><td>암호 연산 장치</td><td>tech</td><td>F4</td><td class="num">24,628</td></tr>
+        <tr><td>무선 전력 송신기</td><td>tech</td><td>F4</td><td class="num">28,332</td></tr>
+        <tr><td>멸종 위기 복제알</td><td>contraband</td><td>F4</td><td class="num">28,669</td></tr>
+        <tr><td>실드 벨트</td><td>weapon</td><td>F4</td><td class="num">32,232</td></tr>
+        <tr><td>방사성 동위원소</td><td>mineral</td><td>F4</td><td class="num">34,221</td></tr>
+        <tr><td>함선 장갑판</td><td>weapon</td><td>F4</td><td class="num">40,287</td></tr>
+        <tr><td>플라즈마 코어</td><td>tech</td><td>F4</td><td class="num">41,000</td></tr>
+        <tr><td>가속 레일</td><td>weapon</td><td>F4</td><td class="num">47,035</td></tr>
+        <tr><td>나노 조립기</td><td>tech</td><td>F4</td><td class="num">52,591</td></tr>
+        <tr><td>유도 미사일</td><td>weapon</td><td>F4</td><td class="num">70,813</td></tr>
+        <tr><td>블랙마켓 키</td><td>contraband</td><td>F4</td><td class="num">86,834</td></tr>
+        <tr><td>ECM 장치</td><td>weapon</td><td>F1</td><td class="num">90,167</td></tr>
+        <tr><td>반물질 용기</td><td>mineral</td><td>F4</td><td class="num">93,015</td></tr>
+        <tr><td>우주 기뢰</td><td>weapon</td><td>F1</td><td class="num">122,378</td></tr>
+        <tr><td>대기 정화기</td><td>tech</td><td>F4</td><td class="num">136,637</td></tr>
+        <tr><td>중력 발생기</td><td>tech</td><td>F1</td><td class="num">181,084</td></tr>
+        <tr><td>행성 지도 데이터</td><td>contraband</td><td>F1</td><td class="num">186,590</td></tr>
+        <tr><td>기업 기밀 데이터</td><td>contraband</td><td>F4</td><td class="num">234,450</td></tr>
+        <tr><td>외계 유물 파편</td><td>contraband</td><td>F2</td><td class="num">260,400</td></tr>
+        <tr><td>휴대용 핵폭탄</td><td>weapon</td><td>F4</td><td class="num">302,759</td></tr>
+        <tr><td>유전자 설계도</td><td>contraband</td><td>F4</td><td class="num">360,177</td></tr>
+        <tr><td>프로토타입 칩</td><td>contraband</td><td>F1</td><td class="num">460,107</td></tr>
+      </tbody></table></div>
+      <h3 id="goods-f2">머큐리움 출발 · 6종</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>품목</th><th>분류</th><th>도착</th><th class="num">기준가</th></tr></thead><tbody>
+        <tr><td>고체 가공 산소</td><td>food</td><td>F1</td><td class="num">850</td></tr>
+        <tr><td>항공 알루미늄 판</td><td>mineral</td><td>F1</td><td class="num">2,943</td></tr>
+        <tr><td>서보 모터 제어기</td><td>tech</td><td>F3</td><td class="num">4,510</td></tr>
+        <tr><td>산업용 탄소 튜브</td><td>mineral</td><td>F1</td><td class="num">6,596</td></tr>
+        <tr><td>생체 인식 스캐너</td><td>tech</td><td>F3</td><td class="num">7,990</td></tr>
+        <tr><td>태양광 패널</td><td>tech</td><td>F3</td><td class="num">12,614</td></tr>
+      </tbody></table></div>
+      <h3 id="goods-f4">아우렐리움 출발 · 12종</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>품목</th><th>분류</th><th>도착</th><th class="num">기준가</th></tr></thead><tbody>
+        <tr><td>대기 정화 이끼</td><td>food</td><td>F3</td><td class="num">124</td></tr>
+        <tr><td>의료용 붕대</td><td>food</td><td>F3</td><td class="num">186</td></tr>
+        <tr><td>나노 실크 원단</td><td>luxury</td><td>F3</td><td class="num">4,515</td></tr>
+        <tr><td>성운 과일주스</td><td>luxury</td><td>F3</td><td class="num">7,525</td></tr>
+        <tr><td>무선 충전 스테이션</td><td>tech</td><td>F3</td><td class="num">18,765</td></tr>
+        <tr><td>양자 프로세서</td><td>tech</td><td>F3</td><td class="num">24,600</td></tr>
+        <tr><td>전자기장 발생기</td><td>tech</td><td>F3</td><td class="num">33,168</td></tr>
+        <tr><td>통신 암호기</td><td>tech</td><td>F3</td><td class="num">59,421</td></tr>
+        <tr><td>전술 드론 본체</td><td>weapon</td><td>F3</td><td class="num">99,803</td></tr>
+        <tr><td>강화 외골격</td><td>weapon</td><td>F3</td><td class="num">141,646</td></tr>
+        <tr><td>레이저 발진기</td><td>weapon</td><td>F3</td><td class="num">191,838</td></tr>
+        <tr><td>워프 코어 시제품</td><td>tech</td><td>F3</td><td class="num">751,520</td></tr>
+      </tbody></table></div>
+      <h3 id="goods-f1">스텔리움 출발 · 30종</h3>
+      <div class="table-wrap"><table>
+      <thead><tr><th>품목</th><th>분류</th><th>도착</th><th class="num">기준가</th></tr></thead><tbody>
+        <tr><td>합성 발효 효소</td><td>food</td><td>F3</td><td class="num">341</td></tr>
+        <tr><td>농축 영양 캡슐</td><td>food</td><td>F3</td><td class="num">482</td></tr>
+        <tr><td>액체 질소 냉매</td><td>mineral</td><td>F3</td><td class="num">520</td></tr>
+        <tr><td>하이브리드 종자</td><td>food</td><td>F2</td><td class="num">703</td></tr>
+        <tr><td>유기농 곡물</td><td>food</td><td>F3</td><td class="num">784</td></tr>
+        <tr><td>해독 나노 시럽</td><td>food</td><td>F3</td><td class="num">949</td></tr>
+        <tr><td>내열 유리 섬유</td><td>mineral</td><td>F3</td><td class="num">1,144</td></tr>
+        <tr><td>극저온 산소</td><td>food</td><td>F3</td><td class="num">1,201</td></tr>
+        <tr><td>광합성 촉진제</td><td>food</td><td>F3</td><td class="num">1,204</td></tr>
+        <tr><td>강화 폴리머 합금</td><td>mineral</td><td>F3</td><td class="num">1,465</td></tr>
+        <tr><td>고강도 세라믹</td><td>mineral</td><td>F3</td><td class="num">1,480</td></tr>
+        <tr><td>인공 혈액 팩</td><td>food</td><td>F2</td><td class="num">1,843</td></tr>
+        <tr><td>고농축 수소</td><td>mineral</td><td>F3</td><td class="num">2,143</td></tr>
+        <tr><td>초전도 와이어</td><td>mineral</td><td>F3</td><td class="num">2,185</td></tr>
+        <tr><td>방사능 차폐 벽돌</td><td>mineral</td><td>F3</td><td class="num">2,343</td></tr>
+        <tr><td>고농축 향신료</td><td>food</td><td>F3</td><td class="num">2,404</td></tr>
+        <tr><td>세포 재생 연고</td><td>food</td><td>F3</td><td class="num">2,408</td></tr>
+        <tr><td>전력 어댑터</td><td>tech</td><td>F3</td><td class="num">2,659</td></tr>
+        <tr><td>정밀 유압 실린더</td><td>mineral</td><td>F3</td><td class="num">3,264</td></tr>
+        <tr><td>그래핀 배터리</td><td>tech</td><td>F3</td><td class="num">3,622</td></tr>
+        <tr><td>티타늄 보강재</td><td>mineral</td><td>F3</td><td class="num">5,487</td></tr>
+        <tr><td>기상 관측 센서</td><td>tech</td><td>F3</td><td class="num">6,087</td></tr>
+        <tr><td>핵융합 셀</td><td>mineral</td><td>F3</td><td class="num">6,607</td></tr>
+        <tr><td>고집적 메모리</td><td>tech</td><td>F2</td><td class="num">6,828</td></tr>
+        <tr><td>정제 중수소</td><td>mineral</td><td>F3</td><td class="num">8,766</td></tr>
+        <tr><td>광자 회로 기판</td><td>tech</td><td>F3</td><td class="num">9,567</td></tr>
+        <tr><td>토양 중화탄</td><td>mineral</td><td>F3</td><td class="num">10,349</td></tr>
+        <tr><td>수리용 나노 용액</td><td>tech</td><td>F3</td><td class="num">10,592</td></tr>
+        <tr><td>고순도 크리스털</td><td>mineral</td><td>F2</td><td class="num">10,884</td></tr>
+        <tr><td>이온 추진제</td><td>mineral</td><td>F3</td><td class="num">11,917</td></tr>
+      </tbody></table></div>
+
+
+      <section class="comments" id="comments">
+        <h2>이 문서에 대한 의견</h2>
+        <div class="giscus-thread" data-category="General"></div>
+      </section>
+    </article>
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">아크파이어 게임 위키 · 비공식 정리본</footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/wiki.js"></script>
+<script src="assets/comments.js"></script>
+</body>
+</html>

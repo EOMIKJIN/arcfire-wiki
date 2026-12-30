@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>전투 드롭 — 아크파이어 위키</title>
+<meta name="description" content="전투 드롭 규칙, 정예·에픽·전설, 고철 12종" />
+<link rel="alternate" hreflang="ko" href="https://eomikjin.github.io/arcfire-wiki/loot.html" />
+<link rel="alternate" hreflang="en" href="https://eomikjin.github.io/arcfire-wiki/en/loot.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="loot">
+
+<header class="site-header">
+  <button class="nav-toggle" type="button" aria-label="메뉴 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="brand" href="wiki.html"><span class="mark">✦</span> 아크파이어 <span class="sub">Game Wiki</span></a>
+  <div class="site-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="text" placeholder="함선, 무기, 세력, 스킬 검색…" autocomplete="off" />
+    <div class="search-hits"></div>
+  </div>
+  <button class="theme-toggle" type="button" aria-label="테마 전환"></button>
+</header>
+<div class="sidebar-scrim"></div>
+
+<div class="shell">
+    <nav class="sidebar">
+    <div class="sidebar-group"><h5>시작</h5><a href="index.html" class="to-landing"><span class="dot"></span>게임 소개</a>
+      <a href="wiki.html" data-page="index"><span class="dot"></span>홈</a></div>
+    <div class="sidebar-group"><h5>세계</h5>
+      <a href="world.html" data-page="world"><span class="dot"></span>세계관 · 아크코어</a>
+      <a href="factions.html" data-page="factions"><span class="dot"></span>4대 세력</a>
+      <a href="diplomacy.html" data-page="diplomacy"><span class="dot"></span>외교 · 교역</a>
+      <a href="galaxy.html" data-page="galaxy"><span class="dot"></span>은하 · 행성</a>
+      <a href="story.html" data-page="story"><span class="dot"></span>스토리 · 미션</a>
+    </div>
+    <div class="sidebar-group"><h5>전력</h5>
+      <a href="ships.html" data-page="ships"><span class="dot"></span>함선</a>
+      <a href="enemies.html" data-page="enemies"><span class="dot"></span>적함</a>
+      <a href="weapons.html" data-page="weapons"><span class="dot"></span>무기체계</a>
+      <a href="skills.html" data-page="skills"><span class="dot"></span>스킬</a>
+      <a href="items.html" data-page="items"><span class="dot"></span>아이템 · 강화</a>
+      <a href="loot.html" data-page="loot" class="active"><span class="dot"></span>전투 드롭</a>
+    </div>
+    <div class="sidebar-group"><h5>체제</h5>
+      <a href="economy.html" data-page="economy"><span class="dot"></span>경제 시스템</a>
+      <a href="planetdev.html" data-page="planetdev"><span class="dot"></span>행성개발</a>
+      <a href="combat.html" data-page="combat"><span class="dot"></span>전투 · 분쟁</a>
+      <a href="arccore.html" data-page="arccore"><span class="dot"></span>아크코어 AI</a>
+      <a href="social.html" data-page="social"><span class="dot"></span>바 · 함장 · 플레이어</a>
+      <a href="growth.html" data-page="growth"><span class="dot"></span>성장 곡선</a>
+      <a href="ui.html" data-page="ui"><span class="dot"></span>게임 UI</a>
+      <a href="shop.html" data-page="shop"><span class="dot"></span>상점 · 시즌패스</a>
+      <a href="hell.html" data-page="hell"><span class="dot"></span>헬 모드</a>
+    </div>
+    <div class="sidebar-group"><h5>공략</h5>
+      <a href="tactics.html" data-page="tactics"><span class="dot"></span>전략 · 전술</a>
+    </div>
+    <div class="sidebar-group"><h5>개발 · 레벨 설계</h5>
+      <a href="zone-cells.html" data-page="zone-cells"><span class="dot"></span>레벨 세포구조도</a>
+    </div>
+    <div class="sidebar-group"><h5>개발 · AI</h5>
+      <a href="twin-fsm.html" data-page="twin-fsm"><span class="dot"></span>AI 트윈 FSM</a>
+    </div>
+    <div class="sidebar-group"><h5>커뮤니티</h5>
+      <a href="community.html" data-page="community"><span class="dot"></span>커뮤니티 게시판</a>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="content-wrap">
+    <article class="content">
+      <div class="eyebrow">전력 · 드롭</div>
+      <h1 class="page-title">전투 드롭</h1>
+      <p class="page-lede">이긴 전투에서만 받는 드롭. 레벨 16부터 정예·에픽·전설이 붙고, 고철 12종은 전투에서만 나온다.</p>
+
+      <p>드롭은 이긴 전투의 결과창을 확인할 때만 들어온다. 패배·도주·호위 실패면 그 판에서 모은 것은 없다. 이기면 최소 1개, 최대 10개. 화물칸이 차면 더 받지 못한다.</p>
+      <h2>레벨 구간</h2>
+      <ul>
+        <li><strong>레벨 1~15:</strong> 판매용 잡화·무역품만. 등급 드롭 없음.</li>
+        <li><strong>레벨 16부터:</strong> 드롭 등급 이름은 <strong>정예 · 에픽 · 전설</strong>. 상점의 기본~최상급과 이름이 다르다.</li>
+      </ul>
+      <p>등급이 붙으려면 전장 레벨이 내 레벨보다 5 넘게 낮지 않아야 한다. 지휘함은 드롭이 확정되고 등급이 더 잘 오른다. 대형함은 판정을 두 번 한다. 하루 전설 상한은 20이다.</p>
+      <p>적 무기 「회수」 등급과 신격 등급은 꺼져 있다. 지금 드롭 목록에 없다.</p>
+      <h2 id="salvage">고철 12종 — 전투에서만</h2>
+      <p>단계 1~6, 단계마다 2종. 크레딧으로 판다. 6단계 설명에 후반 구역 재료라는 말이 있으나, 헬 모드는 본편에 열려 있지 않으므로 이 페이지는 그 두 종을 헬 전용이라고 단정하지 않는다.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th class="num">단계</th><th>품목</th><th class="num">기준가</th><th>설명</th></tr></thead>
+        <tbody>
+        <tr><td class="num">1</td><td>그을린 장갑 파편</td><td class="num">250</td><td>격파된 함선에서 떨어져 나온 장갑 조각. 고철상이 가격을 쳐 준다.</td></tr>
+        <tr><td class="num">1</td><td>끊어진 배선 묶음</td><td class="num">250</td><td>타 버린 함선 배선. 구리만 골라내도 용돈은 된다.</td></tr>
+        <tr><td class="num">2</td><td>파손된 추진 노즐</td><td class="num">2,000</td><td>반쯤 녹은 추진 노즐. 정비소에서 녹여 다시 쓴다.</td></tr>
+        <tr><td class="num">2</td><td>깨진 센서 렌즈</td><td class="num">2,000</td><td>금이 간 탐지 렌즈. 유리보다 코팅이 값나간다.</td></tr>
+        <tr><td class="num">3</td><td>적함 식별 태그</td><td class="num">6,000</td><td>적 함대 소속이 새겨진 금속판. 정보상이 사 간다.</td></tr>
+        <tr><td class="num">3</td><td>손상된 항법 기록기</td><td class="num">6,000</td><td>항로 기록이 일부 남은 장치. 복구하면 쓸모가 있다.</td></tr>
+        <tr><td class="num">4</td><td>균열 난 실드 핵</td><td class="num">12,000</td><td>출력이 새는 실드 발생기 핵. 부품으로 분해해 판다.</td></tr>
+        <tr><td class="num">4</td><td>반쯤 탄 연료 셀</td><td class="num">12,000</td><td>남은 연료를 뽑아 쓸 수 있는 연료 셀.</td></tr>
+        <tr><td class="num">5</td><td>전투 기록 블랙박스</td><td class="num">20,000</td><td>마지막 교전이 담긴 기록 장치. 군 정보부가 비싸게 산다.</td></tr>
+        <tr><td class="num">5</td><td>과열된 무기 냉각관</td><td class="num">20,000</td><td>한계까지 달아오른 냉각관. 특수 합금이 들어 있다.</td></tr>
+        <tr><td class="num">6</td><td>변이 합금 조각</td><td class="num">30,000</td><td>헬 구역에서만 나오는 뒤틀린 합금. 연구소가 탐낸다.</td></tr>
+        <tr><td class="num">6</td><td>일그러진 차원 결정</td><td class="num">30,000</td><td>빛이 휘어 보이는 결정. 정체는 아무도 모른다.</td></tr>
+        </tbody>
+      </table></div>
+      <p>칸 단위 가중치와 불운 보정 횟수는 게임 안 확률 공개 화면이 정본이다. 이 페이지는 큰 규칙만 적는다. 보석으로 사는 드롭 행운은 드롭 <em>개수</em> 기대만 올린다 — <a href="shop.html">상점</a>.</p>
+
+      <section class="comments" id="comments">
+        <h2>이 문서에 대한 의견</h2>
+        <div class="giscus-thread" data-category="General"></div>
+      </section>
+    </article>
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">아크파이어 게임 위키 · 비공식 정리본</footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/wiki.js"></script>
+<script src="assets/comments.js"></script>
+</body>
+</html>

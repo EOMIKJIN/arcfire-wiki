@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>상점 · 시즌패스 — 아크파이어 위키</title>
+<meta name="description" content="유료 상점 상품, 보석 사용처, 시즌 1 프리미엄 패스 혜택" />
+<link rel="alternate" hreflang="ko" href="https://eomikjin.github.io/arcfire-wiki/shop.html" />
+<link rel="alternate" hreflang="en" href="https://eomikjin.github.io/arcfire-wiki/en/shop.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="shop">
+
+<header class="site-header">
+  <button class="nav-toggle" type="button" aria-label="메뉴 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="brand" href="wiki.html"><span class="mark">✦</span> 아크파이어 <span class="sub">Game Wiki</span></a>
+  <div class="site-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="text" placeholder="함선, 무기, 세력, 스킬 검색…" autocomplete="off" />
+    <div class="search-hits"></div>
+  </div>
+  <button class="theme-toggle" type="button" aria-label="테마 전환"></button>
+</header>
+<div class="sidebar-scrim"></div>
+
+<div class="shell">
+    <nav class="sidebar">
+    <div class="sidebar-group"><h5>시작</h5><a href="index.html" class="to-landing"><span class="dot"></span>게임 소개</a>
+      <a href="wiki.html" data-page="index"><span class="dot"></span>홈</a></div>
+    <div class="sidebar-group"><h5>세계</h5>
+      <a href="world.html" data-page="world"><span class="dot"></span>세계관 · 아크코어</a>
+      <a href="factions.html" data-page="factions"><span class="dot"></span>4대 세력</a>
+      <a href="diplomacy.html" data-page="diplomacy"><span class="dot"></span>외교 · 교역</a>
+      <a href="galaxy.html" data-page="galaxy"><span class="dot"></span>은하 · 행성</a>
+      <a href="story.html" data-page="story"><span class="dot"></span>스토리 · 미션</a>
+    </div>
+    <div class="sidebar-group"><h5>전력</h5>
+      <a href="ships.html" data-page="ships"><span class="dot"></span>함선</a>
+      <a href="enemies.html" data-page="enemies"><span class="dot"></span>적함</a>
+      <a href="weapons.html" data-page="weapons"><span class="dot"></span>무기체계</a>
+      <a href="skills.html" data-page="skills"><span class="dot"></span>스킬</a>
+      <a href="items.html" data-page="items"><span class="dot"></span>아이템 · 강화</a>
+      <a href="loot.html" data-page="loot"><span class="dot"></span>전투 드롭</a>
+    </div>
+    <div class="sidebar-group"><h5>체제</h5>
+      <a href="economy.html" data-page="economy"><span class="dot"></span>경제 시스템</a>
+      <a href="planetdev.html" data-page="planetdev"><span class="dot"></span>행성개발</a>
+      <a href="combat.html" data-page="combat"><span class="dot"></span>전투 · 분쟁</a>
+      <a href="arccore.html" data-page="arccore"><span class="dot"></span>아크코어 AI</a>
+      <a href="social.html" data-page="social"><span class="dot"></span>바 · 함장 · 플레이어</a>
+      <a href="growth.html" data-page="growth"><span class="dot"></span>성장 곡선</a>
+      <a href="ui.html" data-page="ui"><span class="dot"></span>게임 UI</a>
+      <a href="shop.html" data-page="shop" class="active"><span class="dot"></span>상점 · 시즌패스</a>
+      <a href="hell.html" data-page="hell"><span class="dot"></span>헬 모드</a>
+    </div>
+    <div class="sidebar-group"><h5>공략</h5>
+      <a href="tactics.html" data-page="tactics"><span class="dot"></span>전략 · 전술</a>
+    </div>
+    <div class="sidebar-group"><h5>개발 · 레벨 설계</h5>
+      <a href="zone-cells.html" data-page="zone-cells"><span class="dot"></span>레벨 세포구조도</a>
+    </div>
+    <div class="sidebar-group"><h5>개발 · AI</h5>
+      <a href="twin-fsm.html" data-page="twin-fsm"><span class="dot"></span>AI 트윈 FSM</a>
+    </div>
+    <div class="sidebar-group"><h5>커뮤니티</h5>
+      <a href="community.html" data-page="community"><span class="dot"></span>커뮤니티 게시판</a>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="content-wrap">
+    <article class="content">
+      <div class="eyebrow">체제 · 상점</div>
+      <h1 class="page-title">상점 · 시즌패스</h1>
+      <p class="page-lede">지금 켜져 있는 상품과 시즌 1 프리미엄 혜택. 일반 이용자의 현금 결제는 아직 닫혀 있다.</p>
+
+      <div class="callout warn">
+        <strong>결제 기능은 연결되어 있으나, 일반 이용자의 현금 결제는 아직 닫혀 있다</strong>
+        상점과 시즌패스는 게임에 있다. 현금 결제 버튼은 허용된 테스트 계정에서만 보인다. 일반 이용자는 아직 현금 결제를 마칠 수 없다. 계정 목록은 여기에 적지 않는다.
+      </div>
+      <p>보석의 크레딧 환율은 고정이다. <strong>보석 1 = 크레딧 2,000</strong>. 시즌 프리미엄이 켜져 있는 동안 이 교환에 +10%p가 붙는다.</p>
+      <h2 id="cash">지금 켜져 있는 현금 상품</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>상품</th><th>표시 가격</th><th>받는 것</th></tr></thead>
+        <tbody>
+          <tr><td>시즌패스 프리미엄</td><td>₩8,900</td><td>아래 시즌 절. 시즌마다 다시 산다. 상점 맨 위.</td></tr>
+          <tr><td>스타터팩</td><td>₩2,900</td><td>계정 1회. 전설 오버차지 광선포(착용 20) + 전설 실드증폭기 2(착용 15) + 보석 30. 두 장비 모두 상점 진열에 없는 드롭 전용 전설. 레벨 1~60에 보인다.</td></tr>
+          <tr><td>소형 보석팩</td><td>₩1,100</td><td>보석 100.</td></tr>
+          <tr><td>특대 보석팩</td><td>₩16,500</td><td>보석 2,600 (기본 2,000 + 30%).</td></tr>
+          <tr><td>행성 소유권 증서</td><td>₩22,000</td><td>계정 1회. 개방 행성 중 1곳의 영구 증서. 같은 행성을 여러 계정이 가질 수 있다. 로컬 점유와는 별개.</td></tr>
+        </tbody>
+      </table></div>
+      <p>중형·대형 보석팩은 표에 있으나 꺼져 있어 판매 목록에 넣지 않는다. VIP Basic / Plus / Max는 상점 문구에 있으나 상품 목록 표에 행이 없다. 이 페이지는 <strong>준비 중 · 판매 목록 아님</strong>으로만 적는다.</p>
+      <h2 id="gems">현금이 아니라 보석으로 사는 것</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>항목</th><th class="num">보석</th><th>규칙</th></tr></thead>
+        <tbody>
+          <tr><td>전투 경험치 ×1.25 · 60분</td><td class="num">30</td><td>하루 1회 · 레벨 1~60</td></tr>
+          <tr><td>드롭 행운 · 60분</td><td class="num">30</td><td>드롭 <em>개수</em> 기대만 ×1.25. 등급 확률과 전설 상한은 그대로. 레벨 16부터 · 하루 2회. 확률은 게임 안에서 공개.</td></tr>
+          <tr><td>수련 피로 초기화</td><td class="num">20</td><td>레벨 16부터 · 하루 2회</td></tr>
+          <tr><td>함선 할인권 10%</td><td class="num">30</td><td>무역소 진열 함선 1척 · 보유 상한 3</td></tr>
+          <tr><td>잠긴 구역 탐사</td><td class="num">60</td><td>레벨·평판 조건을 채운 뒤</td></tr>
+          <tr><td>성계 간 워프</td><td class="num">—</td><td>건너뛰는 홉당 가격이 있으나, 워프 스위치는 지금 꺼져 있다</td></tr>
+        </tbody>
+      </table></div>
+      <p>헬 사냥 이벤트와 드레드노트 라이선스는 꺼져 있어 판매하지 않는다.</p>
+      <h2 id="season">시즌 1 프리미엄 패스</h2>
+      <p>시즌 1은 <strong>2026-12-26 ~ 2027-02-23</strong> (60일). 시험 시즌은 2026-12-25에 끝났다. 시즌 레벨은 파일럿 레벨과 별개다. 200 XP마다 1레벨, 최고 30. XP: 전투 승리 10 · 퀘스트 완료 100 · 교역 매도 5. 활동 XP는 하루 2,000까지. 표 주석은 퀘스트 XP가 이 상한 밖이라고 적고 있어, 이 페이지는 표에 적힌 하루 활동 상한만 적는다.</p>
+      <p>보상 레벨은 5 · 10 · 15 · 20 · 25 · 30. 시즌이 끝나면 프리미엄도 끝나고 다음 시즌으로 넘어가지 않는다. 못 받은 보상은 사라진다. 시즌 중간에 사도, 이미 도달한 레벨의 보상은 받을 수 있다.</p>
+      <div class="callout note">
+        <strong>무료 트랙 보상도 프리미엄을 산 뒤에만 받는다</strong>
+        12-17 이후 무료 트랙 보상은 프리미엄 구매 뒤에만 수령한다. 게임 상점 안내 문구에는 아직 「무료 트랙은 누구나」가 남아 있다. 이 위키는 보상표를 따른다.
+      </div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>혜택</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td>무료 트랙 크레딧</td><td>보상 레벨마다 그 시점 시간당 목표 수입 × 15·20·25·30·40·50분. 합계 180분.</td></tr>
+          <tr><td>프리미엄 크레딧</td><td>같은 분을 한 번 더. 그래서 크레딧 보상이 두 배.</td></tr>
+          <tr><td>보석</td><td>100 · 150 · 150 · 200 · 200 · 250. 합계 1,050. 구매 즉시가 아니라 레벨에 도달해 받을 때.</td></tr>
+          <tr><td>조기 구매</td><td>시즌 시작일부터 7일 안에 사면 보석 50을 바로 지급. 1회.</td></tr>
+          <tr><td>긴급 수리권</td><td>10·20·30레벨에 1장씩, 합계 3. 1장 = 구매 전함이 대파됐을 때 수리비 50% 할인. 일반 내구 수리에는 쓰지 않는다.</td></tr>
+          <tr><td>교환 보너스</td><td>프리미엄인 동안 보석→크레딧 교환 +10%p. 묶음 보너스와 더한다.</td></tr>
+          <tr><td>스킬 초기화</td><td>시즌 동안. 스킬 화면 버튼.</td></tr>
+          <tr><td>전시함</td><td>구매 즉시 네메시스 순양함 1척. 계정 1회. 무역소에서 사지 못한다.</td></tr>
+        </tbody>
+      </table></div>
+
+      <section class="comments" id="comments">
+        <h2>이 문서에 대한 의견</h2>
+        <div class="giscus-thread" data-category="General"></div>
+      </section>
+    </article>
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">아크파이어 게임 위키 · 비공식 정리본</footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/wiki.js"></script>
+<script src="assets/comments.js"></script>
+</body>
+</html>

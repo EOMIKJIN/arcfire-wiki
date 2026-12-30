@@ -164,8 +164,15 @@ window.WIKI_INDEX = [
   { title: "적 함장 목록", page: "적함", href: "enemies.html#all-enemies", tags: "enemy captain list level location weapon 적 함장 레벨 위치 무장" },
   { title: "성장 곡선", page: "체제", href: "growth.html", tags: "level exp growth curve 레벨 경험치 성장 곡선 만렙 보상 배율 로그" },
   { title: "레벨 표 — L1~60", page: "성장 곡선", href: "growth.html#table", tags: "level table exp 레벨 표 필요 경험치 누적" },
-  { title: "타로 운명 시스템", page: "바 · 함장 · 플레이어", href: "social.html#tarot", tags: "tarot destiny 타로" },
+  { title: "스텔라 운명 예언", page: "바 · 함장 · 플레이어", href: "social.html#tarot", tags: "fortune destiny stella 운명 예언" },
   { title: "튜토리얼", page: "바 · 함장 · 플레이어", href: "social.html#tutorial", tags: "tutorial 튜토리얼" },
   { title: "은폐된 진실 (1장)", page: "스토리 · 미션", href: "story.html", tags: "chapter 1 concealed truth 은폐된진실" },
   { title: "라이트홀드", page: "스토리 · 미션", href: "story.html", tags: "lighthold lore" },
+  { title: "외교 · 교역", page: "세계", href: "diplomacy.html", tags: "diplomacy trade envoy intimacy 외교 교역 사절 친밀도 거래창" },
+  { title: "외교 교역 거래창", page: "외교 · 교역", href: "diplomacy.html#trade-window", tags: "trade window ratio 교환비 크림슨 수락" },
+  { title: "출발 교역품 100종", page: "외교 · 교역", href: "diplomacy.html#goods", tags: "trade goods cargo 교역품 크림슨 머큐리움 아우렐리움" },
+  { title: "전투 드롭", page: "전력", href: "loot.html", tags: "loot drop salvage 드롭 고철 정예 에픽 전설" },
+  { title: "상점 · 시즌패스", page: "체제", href: "shop.html", tags: "shop season pass premium gem 상점 시즌패스 보석" },
+  { title: "헬 모드", page: "체제", href: "hell.html", tags: "hell mode 헬 미개방" },
+  { title: "정예 아크드론", page: "전투 · 분쟁", href: "combat.html#elite-drone", tags: "elite drone 정예 아크드론 워프" }
 ];

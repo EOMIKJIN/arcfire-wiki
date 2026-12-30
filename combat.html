@@ -24,12 +24,13 @@
 <div class="sidebar-scrim"></div>
 
 <div class="shell">
-  <nav class="sidebar">
+    <nav class="sidebar">
     <div class="sidebar-group"><h5>시작</h5><a href="index.html" class="to-landing"><span class="dot"></span>게임 소개</a>
       <a href="wiki.html" data-page="index"><span class="dot"></span>홈</a></div>
     <div class="sidebar-group"><h5>세계</h5>
       <a href="world.html" data-page="world"><span class="dot"></span>세계관 · 아크코어</a>
       <a href="factions.html" data-page="factions"><span class="dot"></span>4대 세력</a>
+      <a href="diplomacy.html" data-page="diplomacy"><span class="dot"></span>외교 · 교역</a>
       <a href="galaxy.html" data-page="galaxy"><span class="dot"></span>은하 · 행성</a>
       <a href="story.html" data-page="story"><span class="dot"></span>스토리 · 미션</a>
     </div>
@@ -39,6 +40,7 @@
       <a href="weapons.html" data-page="weapons"><span class="dot"></span>무기체계</a>
       <a href="skills.html" data-page="skills"><span class="dot"></span>스킬</a>
       <a href="items.html" data-page="items"><span class="dot"></span>아이템 · 강화</a>
+      <a href="loot.html" data-page="loot"><span class="dot"></span>전투 드롭</a>
     </div>
     <div class="sidebar-group"><h5>체제</h5>
       <a href="economy.html" data-page="economy"><span class="dot"></span>경제 시스템</a>
@@ -48,6 +50,8 @@
       <a href="social.html" data-page="social"><span class="dot"></span>바 · 함장 · 플레이어</a>
       <a href="growth.html" data-page="growth"><span class="dot"></span>성장 곡선</a>
       <a href="ui.html" data-page="ui"><span class="dot"></span>게임 UI</a>
+      <a href="shop.html" data-page="shop"><span class="dot"></span>상점 · 시즌패스</a>
+      <a href="hell.html" data-page="hell"><span class="dot"></span>헬 모드</a>
     </div>
     <div class="sidebar-group"><h5>공략</h5>
       <a href="tactics.html" data-page="tactics"><span class="dot"></span>전략 · 전술</a>
@@ -84,7 +88,7 @@
           <thead><tr><th>축</th><th>플레이어 경험</th><th>트리거</th><th>난이도 입력</th></tr></thead>
           <tbody>
             <tr><td><strong>A. 허브 실시간 전투</strong></td><td>궤도에 적이 있을 때 준비 완료 후 즉시 교전</td><td>궤도에 적대 함장 존재</td><td>TCL → 무기 로드아웃만</td></tr>
-            <tr><td><strong>B. 웨이브 디펜스(9라운드)</strong></td><td>카운트다운 후 3→6→12로 늘어나는 침입</td><td>접전지역 차례 · 강습 · 임무 지정</td><td>TCL → 침입자 티어(행성 전용 로스터 없을 때만)</td></tr>
+            <tr><td><strong>B. 웨이브 디펜스</strong></td><td>구역마다 판 수와 역할이 다르다. 흐름은 <a href="tactics.html">전략 · 전술</a></td><td>접전지역 차례 · 강습 · 임무 지정</td><td>TCL → 침입자 티어(행성 전용 로스터 없을 때만)</td></tr>
             <tr><td><strong>C. 항행 중 조우전</strong></td><td>성계 이동 중 무작위 인카운터</td><td>확률 판정 · 특정 퀘스트</td><td>조우 대상 레벨 산정 함수</td></tr>
             <tr><td><strong>D. 퀘스트 전투</strong></td><td>이동 중 지정된 적 1척 격파</td><td>임무 전투 오퍼레이션 테이블</td><td>앵커 행성의 TCL·함선 CSV 상속</td></tr>
           </tbody>
@@ -154,7 +158,13 @@
       </ul>
       <p>편입은 정보창에서 확정할 때 1회만 적용되고(틱·부트 자동 실행 없음), 실패하면 금고 지불이 환불된다. 정책 값은 <code>tables/balance/stellium_annex_policy.csv</code>에서 조정한다.</p>
 
-          <section class="comments" id="comments">
+          
+      <h2 id="elite-drone">정예 아크드론</h2>
+      <p>레벨 15부터 일부 전투에서 중형 파이터를 정예 아크드론이 대체한다. 구역 등급에 따라 대체 비율이 다르다. 웨이브 전장 레벨 30 이상에서는 웨이브 막바지에 워프 증원이 붙을 수 있다. 헬 웨이브에는 이 워프를 쓰지 않는다.</p>
+      <p>웨이브 판에서 적 정예가 남아 있으면, 다른 적을 다 잡아도 판이 이어진다. 정예만 남은 시간은 최대 45초이고, 그 뒤에는 남은 정예가 이탈한다. 이동·궤도·퀘스트 판은 이 유지 규칙을 쓰지 않는다.</p>
+      <p>전투 드롭은 <a href="loot.html">전투 드롭</a>. 헬 모드는 <a href="hell.html">본편 미개방</a>.</p>
+
+      <section class="comments" id="comments">
         <h2>이 문서에 대한 의견</h2>
         <div class="giscus-thread" data-category="General"></div>
       </section>
