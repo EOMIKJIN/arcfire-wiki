@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-30T15:06:34.007Z",
+ "updatedAt": "2026-12-31T15:05:59.319Z",
  "total": 2,
  "top": [
   {
    "rank": 1,
    "nickname": "엄스20",
-   "level": 27,
-   "kills": 13,
-   "deaths": 5,
-   "battles": 18
+   "level": 29,
+   "kills": 35,
+   "deaths": 12,
+   "battles": 47
   },
   {
    "rank": 2,
    "nickname": "tester2020",
-   "level": 27,
-   "kills": 9,
-   "deaths": 10,
-   "battles": 19
+   "level": 33,
+   "kills": 29,
+   "deaths": 19,
+   "battles": 48
   }
  ]
 }
